@@ -35,6 +35,13 @@
 #               (where the image came from) and `home` (the scout's scrape
 #               target) — though those often share the org's domain and can seed
 #               the backfill. Emitted into manifest.json.
+#   position    optional, sailing-club and venue only: where it is, as WGS84
+#               decimal degrees to 4 places (about 10 m), e.g.
+#               { lat: 53.3925, lng: -6.0664 }. The clubhouse or, where there is
+#               none, the slipway, pontoon or harbour the club sails from. Leave
+#               it off rather than guess. Emitted into manifest.json.
+#   positionSource required when position is given: a URL or short text saying
+#               where the figure came from. Emitted into manifest.json.
 #   home        optional: homepage to scrape for a logo (scripts/05_scout.py);
 #               defaults to the domain of `source`
 #   candidateUrls optional: list of URLs for the scout to consider as candidates

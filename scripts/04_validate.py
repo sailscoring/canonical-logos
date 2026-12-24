@@ -7,8 +7,9 @@ for fetching.
 If data/manifest.json exists, also validates it: every entry maps to a registry
 id that is not denylisted, its file (and any derivative) exists, the format is
 allowed and matches the file, the recorded sha256 matches the file on disk, each
-variant's `background` re-derives to the value published, and any asset with a
-non-free licence carries an attribution string.
+variant's `background` re-derives to the value published, its position and
+positionSource are the registry's, and any asset with a non-free licence carries
+an attribution string.
 """
 
 from __future__ import annotations
@@ -50,6 +51,12 @@ def _validate_manifest(problems: list[str]) -> None:
             problems.append(f"{where}: not in registry.yaml")
         if eid in denylist:
             problems.append(f"{where}: id is on the denylist but present in the manifest")
+
+        for field in ("position", "positionSource"):
+            if rec.get(field) != by_id.get(eid, {}).get(field):
+                problems.append(
+                    f"{where}: {field} does not match registry.yaml — re-run 03_manifest.py"
+                )
 
         fmt = rec.get("format")
         if fmt not in ALLOWED_FORMATS:

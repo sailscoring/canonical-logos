@@ -92,6 +92,30 @@ entry later can find the full reasoning even after the issue is closed.
   what a better asset would be. Validation enforces the note. Reference the
   tracking issue (`See issue #N`) so provisional entries stay revisitable.
 
+## Club and venue positions
+
+`position` says where a `sailing-club` or `venue` is: its clubhouse or, where it
+has none, the slipway, pontoon or harbour it sails from. A club without premises
+of its own gets the harbour it races from, with the `positionSource` saying so
+(see `dbsc`). The app uses it to put the club on a map and to work out magnetic
+variation, so it has to be the right shore of the right water, not the centre of
+the nearest town.
+
+To source one:
+
+- Look for the club's own figure first (contact page, embedded map, sailing
+  instructions), then Irish Sailing's club finder, Wikidata, or a mapped
+  clubhouse. Never write one down from memory.
+- Check it against a second, independent source, and check the sign of `lng`:
+  everything in Ireland is west, so negative.
+- Four decimal places, WGS84 decimal degrees. Convert degrees and minutes.
+- Say in `positionSource` what was used, including the second source where the
+  figure rests on it.
+- If the sources don't agree to within about 300 m, leave `position` off.
+
+Only `03_manifest.py` and `04_validate.py` need re-running for a position; the
+logo files don't change.
+
 ## Commit / tag / release conventions
 
 - **One logical change per commit.** Messages: `Source <id> (...)` for a new

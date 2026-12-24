@@ -32,6 +32,10 @@ REQUIRED_FIELDS = {"id", "class", "displayName", "source", "sourceKind"}
 # best available, kept deliberately and flagged for replacement. The latter must
 # carry a qualityNote explaining the limitation.
 VALID_QUALITY = {"ok", "provisional"}
+# Only an entity that is somewhere can have a position: a club or a venue, not a
+# class association or a sponsor (nor a regatta, which may move between clubs).
+POSITIONED_CLASSES = {"sailing-club", "venue"}
+POSITION_LIMITS = {"lat": 90, "lng": 180}
 
 
 def load_registry() -> dict[str, Any]:
@@ -40,6 +44,32 @@ def load_registry() -> dict[str, Any]:
     data.setdefault("logos", [])
     data.setdefault("denylist", [])
     return data
+
+
+def check_position(entry: dict[str, Any]) -> list[str]:
+    """Problems with an entry's optional position / positionSource. Empty == OK."""
+    position = entry.get("position")
+    source = entry.get("positionSource")
+    if position is None:
+        return ["positionSource given without a position"] if source is not None else []
+
+    problems: list[str] = []
+    if entry["class"] not in POSITIONED_CLASSES:
+        problems.append(f"position is only allowed on class {sorted(POSITIONED_CLASSES)}")
+    if not (isinstance(source, str) and source.strip()):
+        problems.append("position requires a positionSource")
+
+    if not isinstance(position, dict) or position.keys() != POSITION_LIMITS.keys():
+        problems.append("position must be a mapping of exactly lat and lng")
+        return problems
+    for key, limit in POSITION_LIMITS.items():
+        value = position[key]
+        # bool is an int in Python, so `lat: yes` would otherwise pass as 1.
+        if isinstance(value, bool) or not isinstance(value, (int, float)):
+            problems.append(f"position {key} must be a number")
+        elif not -limit <= value <= limit:
+            problems.append(f"position {key} must be between -{limit} and {limit}")
+    return problems
 
 
 def check_registry(data: dict[str, Any]) -> list[str]:
@@ -88,5 +118,6 @@ def check_registry(data: dict[str, Any]) -> list[str]:
             isinstance(homepage, str) and homepage.startswith(("http://", "https://"))
         ):
             problems.append(f"{where}: homepageUrl must be an http(s) URL")
+        problems.extend(f"{where}: {p}" for p in check_position(entry))
 
     return problems

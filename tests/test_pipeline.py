@@ -40,6 +40,8 @@ logos:
     source: https://example.test/
     sourceKind: direct
     assetUrl: sources/assets/opaque.png
+    position: { lat: 53.3925, lng: -6.0664 }
+    positionSource: https://example.test/contact
   - id: not-sourced
     class: governing-body
     displayName: Not Yet Sourced
@@ -139,6 +141,24 @@ def test_pipeline_end_to_end(tmp_path: Path):
     proc = _run("04_validate.py", tmp_path)
     assert proc.returncode != 0
     assert "background claims 'any'" in proc.stdout + proc.stderr
+
+    # A position travels from the registry to the manifest, null where there is none.
+    assert manifest["schemaVersion"] == "1.2"
+    assert by_id["sample-opaque"]["position"] == {"lat": 53.3925, "lng": -6.0664}
+    assert by_id["sample-opaque"]["positionSource"] == "https://example.test/contact"
+    assert by_id["sample-raster"]["position"] is None
+    assert by_id["sample-raster"]["positionSource"] is None
+
+    # A manifest whose position is not the registry's fails validation too.
+    tampered = json.loads(json.dumps(manifest))
+    for rec in tampered["logos"]:
+        if rec["id"] == "sample-opaque":
+            rec["position"]["lng"] = 6.0664
+    manifest_path.write_text(json.dumps(tampered), encoding="utf-8")
+
+    proc = _run("04_validate.py", tmp_path)
+    assert proc.returncode != 0
+    assert "position does not match registry.yaml" in proc.stdout + proc.stderr
 
     # Restore, so later assertions read the real manifest.
     _run("03_manifest.py", tmp_path)

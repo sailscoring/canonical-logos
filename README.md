@@ -30,7 +30,9 @@ Each tagged GitHub Release will attach:
   fill — derived from the bytes, never hand-declared), source provenance
   (`sourceUrl`, `sourceKind`, `retrievedAt`), the org's official homepage
   (`homepageUrl`, optional — the default click-through target a consumer applies
-  when a scorer picks the logo), and a `quality` flag (`ok`, or `provisional`
+  when a scorer picks the logo), where a club or venue is (`position`, WGS84
+  `lat` / `lng`, with a `positionSource` saying where the figure came from; both
+  `null` when not recorded), and a `quality` flag (`ok`, or `provisional`
   with a `qualityNote` for a sub-par best-available asset kept deliberately and
   flagged for upgrade).
 - **`logos.tar.gz`** — all normalised logo files (SVG where the owner has one;
