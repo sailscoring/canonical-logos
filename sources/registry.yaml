@@ -120,6 +120,8 @@ logos:
     sourceKind: brand-portal
     assetUrl: sources/assets/hyc.png
     homepageUrl: https://www.hyc.ie
+    position: { lat: 53.3886, lng: -6.0676 }
+    positionSource: "Map on the club's contact page (hyc.ie/contact), at the clubhouse; checked against OpenStreetMap."
     note: Modernised HYC logo, the version the club uses on its own results.
       High-res transparent PNG.
 
@@ -130,6 +132,8 @@ logos:
     sourceKind: brand-portal
     assetUrl: sources/assets/dbsc.png
     homepageUrl: https://dbsc.ie
+    position: { lat: 53.2951, lng: -6.1303 }
+    positionSource: "Dún Laoghaire Harbour, from Wikipedia (en.wikipedia.org/wiki/Dún_Laoghaire_Harbour). The harbour the club races from, not a clubhouse: dbsc.ie/about-us says that apart from a starter's hut on the West Pier it has no premises."
     note: >-
       Incorporates the Royal Alfred Yacht Club (merged by RAYC EGM vote,
       2016): the roundel reads "incorporating The Royal Alfred Yacht Club"
@@ -261,6 +265,8 @@ logos:
     sourceKind: brand-portal
     assetUrl: sources/assets/malahide-yc.png
     homepageUrl: https://www.myc.ie
+    position: { lat: 53.4517, lng: -6.1506 }
+    positionSource: "Google Maps place for the clubhouse, linked from myc.ie; checked against OpenStreetMap. The club's dinghy base at Broadmeadows is a second site, about 1.3 km west."
 
   - id: "skerries-sc"
     class: sailing-club
@@ -269,6 +275,8 @@ logos:
     sourceKind: brand-portal
     assetUrl: sources/assets/skerries-sc.png
     homepageUrl: https://skerriessailingclub.com
+    position: { lat: 53.5837, lng: -6.1047 }
+    positionSource: "Map on the club's home page (skerriessailingclub.com); checked against OpenStreetMap."
     quality: provisional
     qualityNote: Official club burgee (goat's-head pennant), clean 1024px transparent PNG from the club site. Burgee-only — no wordmark; would prefer an official transparent wordmark-bearing logo. See issue #5.
 
@@ -279,6 +287,8 @@ logos:
     sourceKind: brand-portal
     assetUrl: sources/assets/sutton-dc.jpg
     homepageUrl: https://sdc.ie
+    position: { lat: 53.3760, lng: -6.1014 }
+    positionSource: "Google Maps place linked from the club's contact page (sdc.ie/contact-us); checked against OpenStreetMap."
 
   - id: "riyc"
     class: sailing-club
@@ -287,6 +297,8 @@ logos:
     sourceKind: brand-portal
     assetUrl: sources/assets/riyc.png
     homepageUrl: https://www.riyc.ie
+    position: { lat: 53.2960, lng: -6.1364 }
+    positionSource: "Irish Sailing club finder (sailing.ie/Training/Find-A-Club-Or-Centre); checked against OpenStreetMap."
 
   - id: "rsgyc"
     class: sailing-club
@@ -295,6 +307,8 @@ logos:
     sourceKind: brand-portal
     assetUrl: sources/assets/rsgyc.png
     homepageUrl: https://rsgyc.ie
+    position: { lat: 53.2945, lng: -6.1326 }
+    positionSource: "Map on the club's contact page (rsgyc.ie/about-us/contact-us); checked against OpenStreetMap."
 
   - id: "national-yc"
     class: sailing-club
@@ -303,6 +317,8 @@ logos:
     sourceKind: brand-portal
     assetUrl: sources/assets/national-yc.png
     homepageUrl: https://nyc.ie
+    position: { lat: 53.2933, lng: -6.1306 }
+    positionSource: "Irish Sailing club finder (sailing.ie/Training/Find-A-Club-Or-Centre), at the clubhouse; checked against OpenStreetMap."
 
   - id: "royal-cork-yc"
     class: sailing-club
@@ -311,6 +327,8 @@ logos:
     sourceKind: brand-portal
     assetUrl: sources/assets/royal-cork-yc.svg
     homepageUrl: https://www.royalcork.com
+    position: { lat: 51.8044, lng: -8.3038 }
+    positionSource: "Map on the club's contact page (royalcork.com/contact); checked against OpenStreetMap."
 
   - id: "lough-ree-yc"
     class: sailing-club
@@ -319,6 +337,8 @@ logos:
     sourceKind: brand-portal
     assetUrl: sources/assets/lough-ree-yc.jpg
     homepageUrl: https://www.lryc.ie
+    position: { lat: 53.4508, lng: -7.9616 }
+    positionSource: "Irish Sailing club finder (sailing.ie/Training/Find-A-Club-Or-Centre); checked against OpenStreetMap."
 
   - id: "lough-derg-yc"
     class: sailing-club
@@ -327,6 +347,8 @@ logos:
     sourceKind: brand-portal
     assetUrl: sources/assets/lough-derg-yc.jpg
     homepageUrl: https://www.ldyc.ie
+    position: { lat: 52.9260, lng: -8.2760 }
+    positionSource: "Map on the club's home page (ldyc.ie); checked against OpenStreetMap."
     quality: provisional
     qualityNote: Composite banner (club wordmark + a training-centre badge) from the site CDN, low height. Replace with the standalone Lough Derg YC logo.
 
@@ -337,6 +359,8 @@ logos:
     sourceKind: brand-portal
     assetUrl: sources/assets/waterford-harbour-sc.png
     homepageUrl: https://whsc.ie
+    position: { lat: 52.1490, lng: -6.9922 }
+    positionSource: "Map on the club's contact page (whsc.ie/club-info/contact); checked against OpenStreetMap."
 
   - id: "kinsale-yc"
     class: sailing-club
@@ -345,6 +369,8 @@ logos:
     sourceKind: brand-portal
     assetUrl: sources/assets/kinsale-yc.svg
     homepageUrl: https://www.kyc.ie
+    position: { lat: 51.7015, lng: -8.5195 }
+    positionSource: "Map on the club's marina page (kyc.ie/marina); checked against OpenStreetMap."
 
   - id: "ballyholme-yc"
     class: sailing-club
@@ -353,6 +379,8 @@ logos:
     sourceKind: brand-portal
     assetUrl: sources/assets/ballyholme-yc.png
     homepageUrl: https://ballyholme.com
+    position: { lat: 54.6679, lng: -5.6533 }
+    positionSource: "Irish Sailing club finder (sailing.ie/Training/Find-A-Club-Or-Centre); checked against OpenStreetMap."
 
   - id: "east-antrim-bc"
     class: sailing-club
@@ -361,6 +389,8 @@ logos:
     sourceKind: direct
     assetUrl: sources/assets/east-antrim-bc.png
     homepageUrl: https://www.eabc.club
+    position: { lat: 54.8422, lng: -5.7996 }
+    positionSource: "Irish Sailing club finder (sailing.ie/Training/Find-A-Club-Or-Centre); checked against OpenStreetMap."
     quality: provisional
     qualityNote: >-
       The club's permanent roundel, but only 290x267 on a baked-in pure-white
@@ -385,6 +415,8 @@ logos:
     sourceKind: brand-portal
     assetUrl: sources/assets/strangford-lough-yc.png
     homepageUrl: https://slyc.co.uk
+    position: { lat: 54.4825, lng: -5.6482 }
+    positionSource: "Map on the club's about page (slyc.co.uk/about-us); checked against OpenStreetMap."
     quality: provisional
     qualityNote: 192px club burgee taken from the site favicon. Replace with a higher-res Strangford Lough YC logo.
 
@@ -940,6 +972,8 @@ logos:
     sourceKind: brand-portal
     assetUrl: sources/assets/galway-bay-sc.jpg
     homepageUrl: https://www.gbsc.ie
+    position: { lat: 53.2445, lng: -8.9688 }
+    positionSource: "Irish Sailing club finder (sailing.ie/Training/Find-A-Club-Or-Centre), at the clubhouse; checked against OpenStreetMap."
 
   - id: "baltimore-sc"
     class: sailing-club
@@ -948,6 +982,8 @@ logos:
     sourceKind: brand-portal
     assetUrl: sources/assets/baltimore-sc.png
     homepageUrl: https://www.baltimoresailingclub.ie
+    position: { lat: 51.4832, lng: -9.3740 }
+    positionSource: "Irish Sailing club finder (sailing.ie/Training/Find-A-Club-Or-Centre). Checked against the club's own description (baltimoresailingclub.ie/about-us: the clubhouse is on the pier) and aerial imagery; OpenStreetMap does not name the club."
 
   - id: "killaloe-sc"
     class: sailing-club
@@ -956,6 +992,8 @@ logos:
     sourceKind: brand-portal
     assetUrl: sources/assets/killaloe-sc.png
     homepageUrl: https://www.killaloesailingclub.com
+    position: { lat: 52.8489, lng: -8.4718 }
+    positionSource: "Irish Sailing club finder (sailing.ie/Training/Find-A-Club-Or-Centre), at the club's jetty and clubhouse on Lough Derg; checked against aerial imagery. The co-ordinates on killaloesailingclub.com (52.84931, -8.4757) are the road entrance, 270 m west."
     quality: provisional
     qualityNote: 600px horizontal lockup (burgee + wordmark) from the site header, on a baked-in white background. Replace with a transparent PNG or vector of the same lockup from the club. See issue #10.
     note: The club also publishes a 1753x1240 JPEG of the stacked lockup and a 2026 flag-only JPEG, both likewise on white and with wide margins the pipeline cannot trim.
@@ -967,6 +1005,8 @@ logos:
     sourceKind: brand-portal
     assetUrl: sources/assets/greystones-sc.png
     homepageUrl: https://www.gsc.ie
+    position: { lat: 53.1506, lng: -6.0634 }
+    positionSource: "Co-ordinates on the club's home page (gsc.ie); checked against OpenStreetMap."
     note: >-
       Twin-sails mark, transparent, 253x200. Same artwork as the live site
       header, which only serves an 80x63 copy; the bytes are the club's own
@@ -983,6 +1023,8 @@ logos:
     sourceKind: brand-portal
     assetUrl: sources/assets/foynes-yc.png
     homepageUrl: https://www.foynesyachtclub.com
+    position: { lat: 52.6149, lng: -9.1150 }
+    positionSource: "Irish Sailing club finder (sailing.ie/Training/Find-A-Club-Or-Centre); checked against OpenStreetMap."
     quality: provisional
     qualityNote: 170x90 club burgee — the largest transparent copy the club has published, small enough that the primary barely exceeds the 200px small derivative. Replace with a higher-res or vector Foynes YC burgee. See issue #12.
     note: >-
@@ -1001,6 +1043,8 @@ logos:
     sourceKind: brand-portal
     assetUrl: sources/assets/whbtc.webp
     homepageUrl: https://whbtc.ie
+    position: { lat: 52.3456, lng: -6.4722 }
+    positionSource: "Map on the club's contact page (whbtc.ie/contact-us); checked against OpenStreetMap."
     note: >-
       Circular red seal, 1000x1000 transparent: "WEXFORD HARBOUR BOAT & TENNIS
       CLUB / FOUNDED 1873" around three arched, scaled, spiny-finned fish (two
@@ -1015,6 +1059,8 @@ logos:
     sourceKind: brand-portal
     assetUrl: sources/assets/glandore-hyc.png
     homepageUrl: https://glandoreyc.com
+    position: { lat: 51.5663, lng: -9.1200 }
+    positionSource: "Irish Sailing club finder (sailing.ie/Training/Find-A-Club-Or-Centre); checked against OpenStreetMap."
     note: >-
       Horizontal lockup, 1170x120 transparent: the club burgee (red-outlined
       pennant over light blue, green headland and dark blue water) with the
@@ -1031,6 +1077,8 @@ logos:
     sourceKind: direct
     assetUrl: sources/assets/schull-harbour-sc.png
     homepageUrl: https://shsc.ie
+    position: { lat: 51.5247, lng: -9.5446 }
+    positionSource: "Weather map on the club's home page (shsc.ie), marked at the root of Schull pier; checked against OpenStreetMap's pier. The club's address is Pier Road."
     quality: provisional
     qualityNote: Burgee on an opaque #f0f0f0 grey field, so it shows as a grey box on a white header, and the bytes are a third party's crop rather than the club's own file. Replace with a transparent standalone burgee from the club. See issue #15.
     note: >-
@@ -1057,6 +1105,8 @@ logos:
     sourceKind: brand-portal
     assetUrl: sources/assets/courtown-sc.png
     homepageUrl: https://courtownsailingclub.ie
+    position: { lat: 52.6428, lng: -6.2253 }
+    positionSource: "Irish Sailing club finder (sailing.ie/Training/Find-A-Club-Or-Centre), about 90 m from the clubhouse; checked against OpenStreetMap and aerial imagery."
     note: >-
       Navy-and-yellow club crest, 1024x935 transparent: "COURTOWN SAILING CLUB"
       round a roundel enclosing a burgee on a staff marked C.S.C., over an "Est
@@ -1073,6 +1123,8 @@ logos:
     sourceKind: brand-portal
     assetUrl: sources/assets/sligo-yc.png
     homepageUrl: https://sligoyachtclub.ie
+    position: { lat: 54.3068, lng: -8.5761 }
+    positionSource: "Irish Sailing club finder (sailing.ie/Training/Find-A-Club-Or-Centre); checked against OpenStreetMap."
     quality: provisional
     qualityNote: 275x155 burgee recomposed from the image XObject + soft mask embedded in the club's own 2026 notice of race, because no standalone copy is published above 150x96. Ask the club for the burgee file its race documents are built from. See issue #17.
     note: >-
@@ -1090,6 +1142,8 @@ logos:
     sourceKind: brand-portal
     assetUrl: sources/assets/lough-erne-yc.png
     homepageUrl: https://www.lougherneyc.com
+    position: { lat: 54.4222, lng: -7.6849 }
+    positionSource: "Irish Sailing club finder (sailing.ie/Training/Find-A-Club-Or-Centre), at the club's pontoons; checked against OpenStreetMap."
     note: >-
       White pennant with a navy cross and a red two-towered castle device,
       285x171. This is the original Wix upload — the site header only renders
@@ -1104,6 +1158,8 @@ logos:
     sourceKind: brand-portal
     assetUrl: sources/assets/mullingar-sc.jpg
     homepageUrl: https://www.mullingarsailingclub.ie
+    position: { lat: 53.5573, lng: -7.3656 }
+    positionSource: "Irish Sailing club finder (sailing.ie/Training/Find-A-Club-Or-Centre); checked against the map on the club's contact page and OpenStreetMap."
     quality: provisional
     qualityNote: 555x150 horizontal lockup on a baked-in pure-white background. Replace with a transparent PNG or vector of the same lockup from the club. See issue #19.
     note: >-
@@ -1122,6 +1178,8 @@ logos:
     sourceKind: brand-portal
     assetUrl: sources/assets/wicklow-sc.png
     homepageUrl: https://wicklowsailingclub.ie
+    position: { lat: 52.9813, lng: -6.0325 }
+    positionSource: "Map on the club's contact page (wicklowsailing.com/wp/contact-us); checked against OpenStreetMap."
     note: >-
       Indigo burgee on a staff carrying a white castle device, over a "Wicklow
       Sailing Club" wordmark. 500x294 transparent. The site is served from
@@ -1140,6 +1198,8 @@ logos:
     sourceKind: brand-portal
     assetUrl: sources/assets/blessington-sc.png
     homepageUrl: https://www.blessingtonsailingclub.com
+    position: { lat: 53.1285, lng: -6.5225 }
+    positionSource: "Map on the club's home page (blessingtonsailingclub.com); checked against OpenStreetMap."
     note: >-
       The club device — a gold harp encircled by blue coiled rope, 400x400
       transparent — matching the club's own definition of its burgee ("a Harp
@@ -1158,6 +1218,8 @@ logos:
     sourceKind: brand-portal
     assetUrl: sources/assets/bray-sc.png
     homepageUrl: https://www.braysailingclub.ie
+    position: { lat: 53.2078, lng: -6.1010 }
+    positionSource: "Map on the club's home page (braysailingclub.ie); checked against OpenStreetMap."
     quality: provisional
     qualityNote: >-
       270x79 horizontal lockup on a baked-in pure-white background — the PNG
@@ -1183,6 +1245,8 @@ logos:
     sourceKind: brand-portal
     assetUrl: sources/assets/mayo-sc.png
     homepageUrl: https://www.mayosailingclub.com
+    position: { lat: 53.8247, lng: -9.6197 }
+    positionSource: "Map on the club's location page (mayosailingclub.com/club/location); checked against OpenStreetMap."
     quality: provisional
     qualityNote: >-
       Clean 1024x289 transparent PNG, but a reversed mark only: the white
@@ -1210,6 +1274,8 @@ logos:
     sourceKind: brand-portal
     assetUrl: sources/assets/garrykennedy-sc.png
     homepageUrl: https://garrykennedysailing.org
+    position: { lat: 52.9047, lng: -8.3442 }
+    positionSource: "Directions link on the club's home page (garrykennedysailing.org), in Garrykennedy harbour; checked against OpenStreetMap. The club says it has no clubhouse."
     quality: provisional
     qualityNote: >-
       Clean transparent lockup, but only 699x118: the site header with a
@@ -1389,6 +1455,8 @@ logos:
     sourceKind: direct
     assetUrl: sources/assets/fastnet-marine-oec.png
     homepageUrl: https://schullsailing.ie
+    position: { lat: 51.5225, lng: -9.5448 }
+    positionSource: "Fáilte Ireland listing (discoverireland.ie/cork/fastnet-marine-and-outdoor-education-centre); checked against the centre's Colla Road address and aerial imagery."
     quality: provisional
     qualityNote: >-
       240x120 of content in a 250x200 canvas — transparent and on-standard, but

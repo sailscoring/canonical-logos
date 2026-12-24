@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.2",
-  "generatedAt": "2026-12-24T10:06:21Z",
+  "generatedAt": "2026-12-24T10:17:51Z",
   "logos": [
     {
       "id": "1720",
@@ -163,8 +163,11 @@
       "sourceUrl": "https://ballyholme.com/wp-content/uploads/2025/06/Ballyholme-BYC-Logo-Burgee-with-text-Outline-Colour-Final-051121.png",
       "sourceKind": "brand-portal",
       "homepageUrl": "https://ballyholme.com",
-      "position": null,
-      "positionSource": null,
+      "position": {
+        "lat": 54.6679,
+        "lng": -5.6533
+      },
+      "positionSource": "Irish Sailing club finder (sailing.ie/Training/Find-A-Club-Or-Centre); checked against OpenStreetMap.",
       "assetUrl": "sources/assets/ballyholme-yc.png",
       "licence": null,
       "attribution": null,
@@ -193,8 +196,11 @@
       "sourceUrl": "https://www.baltimoresailingclub.ie/wp-content/uploads/2019/01/footer_logo.png",
       "sourceKind": "brand-portal",
       "homepageUrl": "https://www.baltimoresailingclub.ie",
-      "position": null,
-      "positionSource": null,
+      "position": {
+        "lat": 51.4832,
+        "lng": -9.374
+      },
+      "positionSource": "Irish Sailing club finder (sailing.ie/Training/Find-A-Club-Or-Centre). Checked against the club's own description (baltimoresailingclub.ie/about-us: the clubhouse is on the pier) and aerial imagery; OpenStreetMap does not name the club.",
       "assetUrl": "sources/assets/baltimore-sc.png",
       "licence": null,
       "attribution": null,
@@ -223,8 +229,11 @@
       "sourceUrl": "https://boxstuff-development-thumbnails.s3.amazonaws.com/1985283_orig.png",
       "sourceKind": "brand-portal",
       "homepageUrl": "https://www.blessingtonsailingclub.com",
-      "position": null,
-      "positionSource": null,
+      "position": {
+        "lat": 53.1285,
+        "lng": -6.5225
+      },
+      "positionSource": "Map on the club's home page (blessingtonsailingclub.com); checked against OpenStreetMap.",
       "assetUrl": "sources/assets/blessington-sc.png",
       "licence": null,
       "attribution": null,
@@ -253,8 +262,11 @@
       "sourceUrl": "https://boxstuff-development-thumbnails.s3.amazonaws.com/813815_orig.png",
       "sourceKind": "brand-portal",
       "homepageUrl": "https://www.braysailingclub.ie",
-      "position": null,
-      "positionSource": null,
+      "position": {
+        "lat": 53.2078,
+        "lng": -6.101
+      },
+      "positionSource": "Map on the club's home page (braysailingclub.ie); checked against OpenStreetMap.",
       "assetUrl": "sources/assets/bray-sc.png",
       "licence": null,
       "attribution": null,
@@ -343,8 +355,11 @@
       "sourceUrl": "https://courtownsailingclub.ie/images/csc/2021_logo.png",
       "sourceKind": "brand-portal",
       "homepageUrl": "https://courtownsailingclub.ie",
-      "position": null,
-      "positionSource": null,
+      "position": {
+        "lat": 52.6428,
+        "lng": -6.2253
+      },
+      "positionSource": "Irish Sailing club finder (sailing.ie/Training/Find-A-Club-Or-Centre), about 90 m from the clubhouse; checked against OpenStreetMap and aerial imagery.",
       "assetUrl": "sources/assets/courtown-sc.png",
       "licence": null,
       "attribution": null,
@@ -373,8 +388,11 @@
       "sourceUrl": "https://dbsc.ie/wp-content/uploads/2021/03/Official-DBSC-Logo-high1-e1676634995134.png",
       "sourceKind": "brand-portal",
       "homepageUrl": "https://dbsc.ie",
-      "position": null,
-      "positionSource": null,
+      "position": {
+        "lat": 53.2951,
+        "lng": -6.1303
+      },
+      "positionSource": "Dún Laoghaire Harbour, from Wikipedia (en.wikipedia.org/wiki/Dún_Laoghaire_Harbour). The harbour the club races from, not a clubhouse: dbsc.ie/about-us says that apart from a starter's hut on the West Pier it has no premises.",
       "assetUrl": "sources/assets/dbsc.png",
       "licence": null,
       "attribution": null,
@@ -460,8 +478,11 @@
       "sourceUrl": "https://www.gp14ireland.com/app/download/38116021/Welcome+GP14+Ulsters+May+2023+%40EABC.pdf",
       "sourceKind": "direct",
       "homepageUrl": "https://www.eabc.club",
-      "position": null,
-      "positionSource": null,
+      "position": {
+        "lat": 54.8422,
+        "lng": -5.7996
+      },
+      "positionSource": "Irish Sailing club finder (sailing.ie/Training/Find-A-Club-Or-Centre); checked against OpenStreetMap.",
       "assetUrl": "sources/assets/east-antrim-bc.png",
       "licence": null,
       "attribution": null,
@@ -520,8 +541,11 @@
       "sourceUrl": "https://www.canoe.ie/wp-content/uploads/2021/11/Fastnet.png",
       "sourceKind": "direct",
       "homepageUrl": "https://schullsailing.ie",
-      "position": null,
-      "positionSource": null,
+      "position": {
+        "lat": 51.5225,
+        "lng": -9.5448
+      },
+      "positionSource": "Fáilte Ireland listing (discoverireland.ie/cork/fastnet-marine-and-outdoor-education-centre); checked against the centre's Colla Road address and aerial imagery.",
       "assetUrl": "sources/assets/fastnet-marine-oec.png",
       "licence": null,
       "attribution": null,
@@ -640,8 +664,11 @@
       "sourceUrl": "https://foynesyachtclub.com/wp-content/uploads/2021/02/Logo_FYClub.png",
       "sourceKind": "brand-portal",
       "homepageUrl": "https://www.foynesyachtclub.com",
-      "position": null,
-      "positionSource": null,
+      "position": {
+        "lat": 52.6149,
+        "lng": -9.115
+      },
+      "positionSource": "Irish Sailing club finder (sailing.ie/Training/Find-A-Club-Or-Centre); checked against OpenStreetMap.",
       "assetUrl": "sources/assets/foynes-yc.png",
       "licence": null,
       "attribution": null,
@@ -670,8 +697,11 @@
       "sourceUrl": "https://static.wixstatic.com/media/524230_4b88c3503c8d41c3a7a8dca680a4548e%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/524230_4b88c3503c8d41c3a7a8dca680a4548e%7Emv2.jpg",
       "sourceKind": "brand-portal",
       "homepageUrl": "https://www.gbsc.ie",
-      "position": null,
-      "positionSource": null,
+      "position": {
+        "lat": 53.2445,
+        "lng": -8.9688
+      },
+      "positionSource": "Irish Sailing club finder (sailing.ie/Training/Find-A-Club-Or-Centre), at the clubhouse; checked against OpenStreetMap.",
       "assetUrl": "sources/assets/galway-bay-sc.jpg",
       "licence": null,
       "attribution": null,
@@ -700,8 +730,11 @@
       "sourceUrl": "https://garrykennedysailing.org/wp-content/uploads/2016/10/header.png",
       "sourceKind": "brand-portal",
       "homepageUrl": "https://garrykennedysailing.org",
-      "position": null,
-      "positionSource": null,
+      "position": {
+        "lat": 52.9047,
+        "lng": -8.3442
+      },
+      "positionSource": "Directions link on the club's home page (garrykennedysailing.org), in Garrykennedy harbour; checked against OpenStreetMap. The club says it has no clubhouse.",
       "assetUrl": "sources/assets/garrykennedy-sc.png",
       "licence": null,
       "attribution": null,
@@ -787,8 +820,11 @@
       "sourceUrl": "https://glandoreyc.com/ycwp/wp-content/uploads/2016/10/GHYC-Logo-O.png",
       "sourceKind": "brand-portal",
       "homepageUrl": "https://glandoreyc.com",
-      "position": null,
-      "positionSource": null,
+      "position": {
+        "lat": 51.5663,
+        "lng": -9.12
+      },
+      "positionSource": "Irish Sailing club finder (sailing.ie/Training/Find-A-Club-Or-Centre); checked against OpenStreetMap.",
       "assetUrl": "sources/assets/glandore-hyc.png",
       "licence": null,
       "attribution": null,
@@ -877,8 +913,11 @@
       "sourceUrl": "https://www.gsc.ie/images/Greystones-Sailing-Club-Logo.png",
       "sourceKind": "brand-portal",
       "homepageUrl": "https://www.gsc.ie",
-      "position": null,
-      "positionSource": null,
+      "position": {
+        "lat": 53.1506,
+        "lng": -6.0634
+      },
+      "positionSource": "Co-ordinates on the club's home page (gsc.ie); checked against OpenStreetMap.",
       "assetUrl": "sources/assets/greystones-sc.png",
       "licence": null,
       "attribution": null,
@@ -994,8 +1033,11 @@
       "sourceUrl": "https://www.hyc.ie/system/files/7225/original/hyc-logo-new.png",
       "sourceKind": "brand-portal",
       "homepageUrl": "https://www.hyc.ie",
-      "position": null,
-      "positionSource": null,
+      "position": {
+        "lat": 53.3886,
+        "lng": -6.0676
+      },
+      "positionSource": "Map on the club's contact page (hyc.ie/contact), at the clubhouse; checked against OpenStreetMap.",
       "assetUrl": "sources/assets/hyc.png",
       "licence": null,
       "attribution": null,
@@ -1381,8 +1423,11 @@
       "sourceUrl": "https://www.killaloesailingclub.com/wp-content/uploads/2022/08/Killaloe-sailing-300x118-1.png",
       "sourceKind": "brand-portal",
       "homepageUrl": "https://www.killaloesailingclub.com",
-      "position": null,
-      "positionSource": null,
+      "position": {
+        "lat": 52.8489,
+        "lng": -8.4718
+      },
+      "positionSource": "Irish Sailing club finder (sailing.ie/Training/Find-A-Club-Or-Centre), at the club's jetty and clubhouse on Lough Derg; checked against aerial imagery. The co-ordinates on killaloesailingclub.com (52.84931, -8.4757) are the road entrance, 270 m west.",
       "assetUrl": "sources/assets/killaloe-sc.png",
       "licence": null,
       "attribution": null,
@@ -1411,8 +1456,11 @@
       "sourceUrl": "https://www.kyc.ie/wp-content/uploads/2021/01/kyc-logo-2.svg",
       "sourceKind": "brand-portal",
       "homepageUrl": "https://www.kyc.ie",
-      "position": null,
-      "positionSource": null,
+      "position": {
+        "lat": 51.7015,
+        "lng": -8.5195
+      },
+      "positionSource": "Map on the club's marina page (kyc.ie/marina); checked against OpenStreetMap.",
       "assetUrl": "sources/assets/kinsale-yc.svg",
       "licence": null,
       "attribution": null,
@@ -1438,8 +1486,11 @@
       "sourceUrl": "https://boxstuff-development-thumbnails.s3.amazonaws.com/1779921_orig.jpg",
       "sourceKind": "brand-portal",
       "homepageUrl": "https://www.ldyc.ie",
-      "position": null,
-      "positionSource": null,
+      "position": {
+        "lat": 52.926,
+        "lng": -8.276
+      },
+      "positionSource": "Map on the club's home page (ldyc.ie); checked against OpenStreetMap.",
       "assetUrl": "sources/assets/lough-derg-yc.jpg",
       "licence": null,
       "attribution": null,
@@ -1468,8 +1519,11 @@
       "sourceUrl": "https://static.wixstatic.com/media/f7b5e2_a7284b25b83548e1ac7f8f1399818010~mv2.png",
       "sourceKind": "brand-portal",
       "homepageUrl": "https://www.lougherneyc.com",
-      "position": null,
-      "positionSource": null,
+      "position": {
+        "lat": 54.4222,
+        "lng": -7.6849
+      },
+      "positionSource": "Irish Sailing club finder (sailing.ie/Training/Find-A-Club-Or-Centre), at the club's pontoons; checked against OpenStreetMap.",
       "assetUrl": "sources/assets/lough-erne-yc.png",
       "licence": null,
       "attribution": null,
@@ -1498,8 +1552,11 @@
       "sourceUrl": "https://www.lryc.ie/wp-content/uploads/2024/02/plainLogo2.jpg",
       "sourceKind": "brand-portal",
       "homepageUrl": "https://www.lryc.ie",
-      "position": null,
-      "positionSource": null,
+      "position": {
+        "lat": 53.4508,
+        "lng": -7.9616
+      },
+      "positionSource": "Irish Sailing club finder (sailing.ie/Training/Find-A-Club-Or-Centre); checked against OpenStreetMap.",
       "assetUrl": "sources/assets/lough-ree-yc.jpg",
       "licence": null,
       "attribution": null,
@@ -1528,8 +1585,11 @@
       "sourceUrl": "https://www.myc.ie/wp-content/uploads/2016/07/New-MYC-Logo-300x180-1.png",
       "sourceKind": "brand-portal",
       "homepageUrl": "https://www.myc.ie",
-      "position": null,
-      "positionSource": null,
+      "position": {
+        "lat": 53.4517,
+        "lng": -6.1506
+      },
+      "positionSource": "Google Maps place for the clubhouse, linked from myc.ie; checked against OpenStreetMap. The club's dinghy base at Broadmeadows is a second site, about 1.3 km west.",
       "assetUrl": "sources/assets/malahide-yc.png",
       "licence": null,
       "attribution": null,
@@ -1558,8 +1618,11 @@
       "sourceUrl": "https://www.mayosailingclub.com/wp-content/uploads/2024/11/MSC-Logo-noBG.png",
       "sourceKind": "brand-portal",
       "homepageUrl": "https://www.mayosailingclub.com",
-      "position": null,
-      "positionSource": null,
+      "position": {
+        "lat": 53.8247,
+        "lng": -9.6197
+      },
+      "positionSource": "Map on the club's location page (mayosailingclub.com/club/location); checked against OpenStreetMap.",
       "assetUrl": "sources/assets/mayo-sc.png",
       "licence": null,
       "attribution": null,
@@ -1735,8 +1798,11 @@
       "sourceUrl": "https://www.mullingarsailingclub.ie/uploads/4/8/0/1/48012527/msc-logo-horizontal-555-x-150px.jpg",
       "sourceKind": "brand-portal",
       "homepageUrl": "https://www.mullingarsailingclub.ie",
-      "position": null,
-      "positionSource": null,
+      "position": {
+        "lat": 53.5573,
+        "lng": -7.3656
+      },
+      "positionSource": "Irish Sailing club finder (sailing.ie/Training/Find-A-Club-Or-Centre); checked against the map on the club's contact page and OpenStreetMap.",
       "assetUrl": "sources/assets/mullingar-sc.jpg",
       "licence": null,
       "attribution": null,
@@ -1792,8 +1858,11 @@
       "sourceUrl": "https://nyc.ie/wp-content/uploads/2022/07/The_National_Yacht_Club-PNG-01.png",
       "sourceKind": "brand-portal",
       "homepageUrl": "https://nyc.ie",
-      "position": null,
-      "positionSource": null,
+      "position": {
+        "lat": 53.2933,
+        "lng": -6.1306
+      },
+      "positionSource": "Irish Sailing club finder (sailing.ie/Training/Find-A-Club-Or-Centre), at the clubhouse; checked against OpenStreetMap.",
       "assetUrl": "sources/assets/national-yc.png",
       "licence": null,
       "attribution": null,
@@ -2023,8 +2092,11 @@
       "sourceUrl": "https://www.riyc.ie/apple-touch-icon",
       "sourceKind": "brand-portal",
       "homepageUrl": "https://www.riyc.ie",
-      "position": null,
-      "positionSource": null,
+      "position": {
+        "lat": 53.296,
+        "lng": -6.1364
+      },
+      "positionSource": "Irish Sailing club finder (sailing.ie/Training/Find-A-Club-Or-Centre); checked against OpenStreetMap.",
       "assetUrl": "sources/assets/riyc.png",
       "licence": null,
       "attribution": null,
@@ -2113,8 +2185,11 @@
       "sourceUrl": "https://www.royalcork.com/wp-content/uploads/2025/07/royal-cork-yacht-club-logo.svg",
       "sourceKind": "brand-portal",
       "homepageUrl": "https://www.royalcork.com",
-      "position": null,
-      "positionSource": null,
+      "position": {
+        "lat": 51.8044,
+        "lng": -8.3038
+      },
+      "positionSource": "Map on the club's contact page (royalcork.com/contact); checked against OpenStreetMap.",
       "assetUrl": "sources/assets/royal-cork-yc.svg",
       "licence": null,
       "attribution": null,
@@ -2230,8 +2305,11 @@
       "sourceUrl": "https://rsgyc.ie/wp-content/themes/RSG-Theme/img/rsgy-logo.png",
       "sourceKind": "brand-portal",
       "homepageUrl": "https://rsgyc.ie",
-      "position": null,
-      "positionSource": null,
+      "position": {
+        "lat": 53.2945,
+        "lng": -6.1326
+      },
+      "positionSource": "Map on the club's contact page (rsgyc.ie/about-us/contact-us); checked against OpenStreetMap.",
       "assetUrl": "sources/assets/rsgyc.png",
       "licence": null,
       "attribution": null,
@@ -2320,8 +2398,11 @@
       "sourceUrl": "https://www.irishsailingleague.com/post/schull-harbour-sailing-club-get-first-entry-in-for-irish-sailing-league-2025",
       "sourceKind": "direct",
       "homepageUrl": "https://shsc.ie",
-      "position": null,
-      "positionSource": null,
+      "position": {
+        "lat": 51.5247,
+        "lng": -9.5446
+      },
+      "positionSource": "Weather map on the club's home page (shsc.ie), marked at the root of Schull pier; checked against OpenStreetMap's pier. The club's address is Pier Road.",
       "assetUrl": "sources/assets/schull-harbour-sc.png",
       "licence": null,
       "attribution": null,
@@ -2410,8 +2491,11 @@
       "sourceUrl": "https://skerriessailingclub.com/generated-favicons/1458635.ico",
       "sourceKind": "brand-portal",
       "homepageUrl": "https://skerriessailingclub.com",
-      "position": null,
-      "positionSource": null,
+      "position": {
+        "lat": 53.5837,
+        "lng": -6.1047
+      },
+      "positionSource": "Map on the club's home page (skerriessailingclub.com); checked against OpenStreetMap.",
       "assetUrl": "sources/assets/skerries-sc.png",
       "licence": null,
       "attribution": null,
@@ -2440,8 +2524,11 @@
       "sourceUrl": "https://sligoyachtclub.ie/wp-content/uploads/2026/03/SYC_Club_Racing_NoR_2026.pdf",
       "sourceKind": "brand-portal",
       "homepageUrl": "https://sligoyachtclub.ie",
-      "position": null,
-      "positionSource": null,
+      "position": {
+        "lat": 54.3068,
+        "lng": -8.5761
+      },
+      "positionSource": "Irish Sailing club finder (sailing.ie/Training/Find-A-Club-Or-Centre); checked against OpenStreetMap.",
       "assetUrl": "sources/assets/sligo-yc.png",
       "licence": null,
       "attribution": null,
@@ -2530,8 +2617,11 @@
       "sourceUrl": "https://slyc.co.uk/wp-content/uploads/2025/07/favicon.png",
       "sourceKind": "brand-portal",
       "homepageUrl": "https://slyc.co.uk",
-      "position": null,
-      "positionSource": null,
+      "position": {
+        "lat": 54.4825,
+        "lng": -5.6482
+      },
+      "positionSource": "Map on the club's about page (slyc.co.uk/about-us); checked against OpenStreetMap.",
       "assetUrl": "sources/assets/strangford-lough-yc.png",
       "licence": null,
       "attribution": null,
@@ -2560,8 +2650,11 @@
       "sourceUrl": "https://sdc.ie/wp-content/uploads/2018/05/SDC-Logo-Horizontal-60px.jpg",
       "sourceKind": "brand-portal",
       "homepageUrl": "https://sdc.ie",
-      "position": null,
-      "positionSource": null,
+      "position": {
+        "lat": 53.376,
+        "lng": -6.1014
+      },
+      "positionSource": "Google Maps place linked from the club's contact page (sdc.ie/contact-us); checked against OpenStreetMap.",
       "assetUrl": "sources/assets/sutton-dc.jpg",
       "licence": null,
       "attribution": null,
@@ -2794,8 +2887,11 @@
       "sourceUrl": "https://whsc.ie/wp-content/uploads/2022/03/LOGO-WHSC.png",
       "sourceKind": "brand-portal",
       "homepageUrl": "https://whsc.ie",
-      "position": null,
-      "positionSource": null,
+      "position": {
+        "lat": 52.149,
+        "lng": -6.9922
+      },
+      "positionSource": "Map on the club's contact page (whsc.ie/club-info/contact); checked against OpenStreetMap.",
       "assetUrl": "sources/assets/waterford-harbour-sc.png",
       "licence": null,
       "attribution": null,
@@ -2854,8 +2950,11 @@
       "sourceUrl": "https://whbtc.ie/wp-content/uploads/2024/02/WHBTC-Logo-01.webp",
       "sourceKind": "brand-portal",
       "homepageUrl": "https://whbtc.ie",
-      "position": null,
-      "positionSource": null,
+      "position": {
+        "lat": 52.3456,
+        "lng": -6.4722
+      },
+      "positionSource": "Map on the club's contact page (whbtc.ie/contact-us); checked against OpenStreetMap.",
       "assetUrl": "sources/assets/whbtc.webp",
       "licence": null,
       "attribution": null,
@@ -2884,8 +2983,11 @@
       "sourceUrl": "https://wicklowsailing.com/wp/wp-content/uploads/2023/02/WSC-header-logo.png",
       "sourceKind": "brand-portal",
       "homepageUrl": "https://wicklowsailingclub.ie",
-      "position": null,
-      "positionSource": null,
+      "position": {
+        "lat": 52.9813,
+        "lng": -6.0325
+      },
+      "positionSource": "Map on the club's contact page (wicklowsailing.com/wp/contact-us); checked against OpenStreetMap.",
       "assetUrl": "sources/assets/wicklow-sc.png",
       "licence": null,
       "attribution": null,

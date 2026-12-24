@@ -104,8 +104,10 @@ the nearest town.
 To source one:
 
 - Look for the club's own figure first (contact page, embedded map, sailing
-  instructions), then Irish Sailing's club finder, Wikidata, or a mapped
-  clubhouse. Never write one down from memory.
+  instructions), then Irish Sailing's club finder or Wikidata. Never write one
+  down from memory.
+- Use OpenStreetMap to check a figure, not as its source: its data is under the
+  ODbL, and this manifest is MIT.
 - Check it against a second, independent source, and check the sign of `lng`:
   everything in Ireland is west, so negative.
 - Four decimal places, WGS84 decimal degrees. Convert degrees and minutes.
