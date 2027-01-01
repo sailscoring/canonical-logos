@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.2",
-  "generatedAt": "2026-12-24T10:17:51Z",
+  "generatedAt": "2027-01-01T18:06:40Z",
   "logos": [
     {
       "id": "1720",
@@ -440,7 +440,7 @@
       "displayName": "Dubarry of Ireland",
       "file": "logos/dubarry.svg",
       "format": "svg",
-      "sha256": "8a44dc2360b9a5f02e2f53e18533b633c2a999c4745aeb75b8fb2368c6149639",
+      "sha256": "7de7dea238a6b2cd7e1a41de5a2ec2280728bc36b393428b0a16458231e28d09",
       "variants": [
         {
           "file": "logos/dubarry.svg",
@@ -782,7 +782,7 @@
       "displayName": "Gill",
       "file": "logos/gill.svg",
       "format": "svg",
-      "sha256": "1f487cc8a6cac2e28259a03ef1efe122cb830558dc99a4bb4b55cd12ce7fd35c",
+      "sha256": "0a7c6f050448b06d18993a37d7a1d2c120b407bde46fc05efbed16493e2a680c",
       "variants": [
         {
           "file": "logos/gill.svg",
@@ -965,7 +965,7 @@
       "displayName": "Henri-Lloyd",
       "file": "logos/henri-lloyd.svg",
       "format": "svg",
-      "sha256": "b7568b64d63e11e756b3cf0a10bb2187ec26c25ffa3c4728d1a31aa285a3c77a",
+      "sha256": "eb6f19143d0fb55a0b3dedfc292c81a53062bed5b99642031f5d8ecdaf52e750",
       "variants": [
         {
           "file": "logos/henri-lloyd.svg",
@@ -1820,7 +1820,7 @@
       "displayName": "Musto",
       "file": "logos/musto.svg",
       "format": "svg",
-      "sha256": "e682642fcec148a6da05fb2142fab817ee782361dc327c5cb1756b54e5650495",
+      "sha256": "e41d6800b8644921fbdf5ab140566443390940e1d25f3e7f9a7911986dfab2f2",
       "variants": [
         {
           "file": "logos/musto.svg",
@@ -1880,7 +1880,7 @@
       "displayName": "North Sails",
       "file": "logos/north-sails.svg",
       "format": "svg",
-      "sha256": "a69116c9c935b0f220fc128d78c7733702524fae2c5a94efd93760fae52b3214",
+      "sha256": "409948098ac50436cc61803f23844f0192d15b46c59114bc004730ee4f641fe6",
       "variants": [
         {
           "file": "logos/north-sails.svg",
@@ -2789,7 +2789,7 @@
       "displayName": "Volvo",
       "file": "logos/volvo.svg",
       "format": "svg",
-      "sha256": "22b9f85ebf48e314a38f59cd697c8819c1453830a0d71a328db298a6b3787132",
+      "sha256": "6a60caa26d4f74375949e26bd91b56157f8b99bdc6b32a0eeae6a8311d256786",
       "variants": [
         {
           "file": "logos/volvo.svg",

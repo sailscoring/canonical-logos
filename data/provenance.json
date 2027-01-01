@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-11-17T12:32:34Z",
+  "generatedAt": "2027-01-01T18:06:35Z",
   "assets": [
     {
       "id": "world-sailing",
@@ -818,7 +818,8 @@
       "file": "logos/gill.svg",
       "fetchedFormat": "svg",
       "rawSha256": "1f487cc8a6cac2e28259a03ef1efe122cb830558dc99a4bb4b55cd12ce7fd35c",
-      "retrievedAt": "2026-10-30T13:45:42Z"
+      "retrievedAt": "2026-10-30T13:45:42Z",
+      "normalisedSha256": "0a7c6f050448b06d18993a37d7a1d2c120b407bde46fc05efbed16493e2a680c"
     },
     {
       "id": "henri-lloyd",
@@ -826,7 +827,8 @@
       "file": "logos/henri-lloyd.svg",
       "fetchedFormat": "svg",
       "rawSha256": "b7568b64d63e11e756b3cf0a10bb2187ec26c25ffa3c4728d1a31aa285a3c77a",
-      "retrievedAt": "2026-10-30T13:45:49Z"
+      "retrievedAt": "2026-10-30T13:45:49Z",
+      "normalisedSha256": "eb6f19143d0fb55a0b3dedfc292c81a53062bed5b99642031f5d8ecdaf52e750"
     },
     {
       "id": "north-sails",
@@ -834,7 +836,8 @@
       "file": "logos/north-sails.svg",
       "fetchedFormat": "svg",
       "rawSha256": "a69116c9c935b0f220fc128d78c7733702524fae2c5a94efd93760fae52b3214",
-      "retrievedAt": "2026-10-30T13:45:56Z"
+      "retrievedAt": "2026-10-30T13:45:56Z",
+      "normalisedSha256": "409948098ac50436cc61803f23844f0192d15b46c59114bc004730ee4f641fe6"
     },
     {
       "id": "volvo",
@@ -842,7 +845,8 @@
       "file": "logos/volvo.svg",
       "fetchedFormat": "svg",
       "rawSha256": "22b9f85ebf48e314a38f59cd697c8819c1453830a0d71a328db298a6b3787132",
-      "retrievedAt": "2026-10-30T13:46:03Z"
+      "retrievedAt": "2026-10-30T13:46:03Z",
+      "normalisedSha256": "6a60caa26d4f74375949e26bd91b56157f8b99bdc6b32a0eeae6a8311d256786"
     },
     {
       "id": "helly-hansen",
@@ -877,7 +881,8 @@
       "file": "logos/dubarry.svg",
       "fetchedFormat": "svg",
       "rawSha256": "8a44dc2360b9a5f02e2f53e18533b633c2a999c4745aeb75b8fb2368c6149639",
-      "retrievedAt": "2026-10-30T13:46:32Z"
+      "retrievedAt": "2026-10-30T13:46:32Z",
+      "normalisedSha256": "7de7dea238a6b2cd7e1a41de5a2ec2280728bc36b393428b0a16458231e28d09"
     },
     {
       "id": "musto",
@@ -885,7 +890,8 @@
       "file": "logos/musto.svg",
       "fetchedFormat": "svg",
       "rawSha256": "e682642fcec148a6da05fb2142fab817ee782361dc327c5cb1756b54e5650495",
-      "retrievedAt": "2026-10-30T13:48:06Z"
+      "retrievedAt": "2026-10-30T13:48:06Z",
+      "normalisedSha256": "e41d6800b8644921fbdf5ab140566443390940e1d25f3e7f9a7911986dfab2f2"
     },
     {
       "id": "fastnet-marine-oec",
