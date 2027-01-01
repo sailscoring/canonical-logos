@@ -7,7 +7,6 @@ venv/
 
 # uv
 .uv/
-uv.lock
 
 # Tooling
 .ruff_cache/

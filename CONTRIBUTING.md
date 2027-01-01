@@ -35,9 +35,9 @@ commit/tag/release conventions — is in **[CLAUDE.md](./CLAUDE.md)**. In short:
 4. Commit the registry edit **together with** the regenerated `data/` and
    `logos/`, so the published dataset always matches the registry.
 
-**Dev setup:** Python 3.12+ with [uv](https://docs.astral.sh/uv/), and
-[SVGO](https://github.com/svg/svgo) (`npm install -g svgo`) for vector
-minification. See the [README](./README.md).
+**Dev setup:** [uv](https://docs.astral.sh/uv/) (`uv sync`) for Python, and Node
+(`npm ci`) for [SVGO](https://github.com/svg/svgo), which minifies vectors. See
+the [README](./README.md).
 
 ## Posture
 

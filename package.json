@@ -1,0 +1,9 @@
+{
+  "name": "canonical-logos-tools",
+  "private": true,
+  "description": "Pins SVGO for scripts/02_normalise.py. Nothing here is published or deployed.",
+  "license": "MIT",
+  "devDependencies": {
+    "svgo": "4.1.0"
+  }
+}

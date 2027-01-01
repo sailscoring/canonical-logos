@@ -81,6 +81,7 @@ def test_pipeline_end_to_end(tmp_path: Path):
     (tmp_path / "sources" / "assets").mkdir(parents=True)
     (tmp_path / "sources" / "registry.yaml").write_text(REGISTRY, encoding="utf-8")
     shutil.copy(REPO_ROOT / "svgo.config.mjs", tmp_path / "svgo.config.mjs")
+    (tmp_path / "node_modules").symlink_to(REPO_ROOT / "node_modules")  # the pinned SVGO
 
     # A transparent raster with content in a sub-region (exercises the trim). An
     # ellipse, not a rectangle: it spans the same bounding box, so the trim still

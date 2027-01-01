@@ -29,10 +29,10 @@ jobs:
           node-version: "24"
 
       - name: Sync deps
-        run: uv sync
+        run: uv sync --locked
 
       - name: Install SVGO
-        run: npm install -g svgo  # 02_normalise.py uses `npx --no-install svgo`
+        run: npm ci  # the version pinned in package-lock.json
 
       - name: Fetch assets
         run: uv run python scripts/01_fetch.py

@@ -96,13 +96,14 @@ enhancement on the consuming side.
 
 ## Development
 
-Requires Python 3.12+ and [`uv`](https://docs.astral.sh/uv/). The SVG
-normalisation step also needs [SVGO](https://github.com/svg/svgo)
-(`npm install -g svgo`); without it, vectors are passed through un-minified
-(still valid) and a warning is printed — raster normalisation is unaffected.
+Requires [`uv`](https://docs.astral.sh/uv/), which installs the Python version in
+`.python-version`, and Node for [SVGO](https://github.com/svg/svgo), which the
+normalisation step uses on vectors. Both lockfiles are committed: a different
+Pillow or SVGO produces different files from the same artwork.
 
 ```sh
 uv sync
+npm ci
 uv run pytest
 uv run ruff check
 ```

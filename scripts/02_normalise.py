@@ -1,9 +1,10 @@
 """Normalise downloaded assets to the house standard (see CLAUDE.md).
 
 Format and size only — NEVER recolour, crop into, or restyle a mark.
-  - SVG: run SVGO (svgo.config.mjs) in place. Best-effort — if SVGO is not
-    installed (`npx --no-install svgo`) the original valid SVG is kept and a
-    warning is printed. CI installs SVGO; locally run `npm install -g svgo`.
+  - SVG: run SVGO (svgo.config.mjs) in place, at the version pinned in
+    package-lock.json. SVGO missing is an error (run `npm ci`): an SVG committed
+    without it comes back minified, and looks changed, on the next CI rebuild.
+    A file SVGO cannot process is kept as it is, with a warning.
   - Raster (png/jpg/gif/webp/bmp): trim to the non-transparent bounding box,
     cap the longest edge, force a transparent RGBA PNG, strip metadata, and
     write a small derivative (<id>.small.png) for the ~100 px header slot.
@@ -16,40 +17,23 @@ from __future__ import annotations
 
 import subprocess
 import sys
-from functools import cache
 from pathlib import Path
 
 from _registry import LOGOS_DIR, REPO_ROOT
 from PIL import Image
 
+# The locally installed, pinned SVGO; never a global one of some other version.
+SVGO = REPO_ROOT / "node_modules" / ".bin" / "svgo"
 MAX_EDGE = 512  # longest edge of the primary raster
 SMALL_EDGE = 200  # longest edge of the header derivative (~100px slot, retina)
 RASTER_EXTS = {".png", ".jpg", ".jpeg", ".gif", ".webp", ".bmp"}
 
 
-@cache
-def _svgo_available() -> bool:
-    try:
-        r = subprocess.run(
-            ["npx", "--no-install", "svgo", "--version"],
-            cwd=REPO_ROOT,
-            capture_output=True,
-            timeout=60,
-        )
-        return r.returncode == 0
-    except (OSError, subprocess.SubprocessError):
-        return False
-
-
 def _normalise_svg(path: Path) -> None:
-    if not _svgo_available():
-        print(f"  warn: SVGO not installed; left {path.name} un-minified")
-        return
     # Best-effort: a single SVGO failure must not abort the batch. Keep the
     # original (still a valid SVG) and warn.
     r = subprocess.run(
-        ["npx", "--no-install", "svgo", "--config", "svgo.config.mjs", "-i", str(path),
-         "-o", str(path)],
+        [str(SVGO), "--config", "svgo.config.mjs", "-i", str(path), "-o", str(path)],
         cwd=REPO_ROOT,
         check=False,
         capture_output=True,
@@ -86,6 +70,9 @@ def main() -> int:
     if not LOGOS_DIR.is_dir():
         print("no logos/ directory — run 01_fetch.py first.")
         return 0
+    if not SVGO.is_file():
+        print("SVGO is not installed — run `npm ci` first.", file=sys.stderr)
+        return 1
 
     count = 0
     for path in sorted(LOGOS_DIR.iterdir()):
