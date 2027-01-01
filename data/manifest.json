@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.2",
-  "generatedAt": "2026-12-24T10:17:51Z",
+  "generatedAt": "2027-01-01T11:55:09Z",
   "logos": [
     {
       "id": "1720",
@@ -8,7 +8,7 @@
       "displayName": "1720",
       "file": "logos/1720.png",
       "format": "png",
-      "sha256": "40a875828bd5373ea49b499274d864427ec94c2fdb6b5017c78fa624ef08d83c",
+      "sha256": "e8a010c4adea91f9e6cea07c5a8f8459a23813da7735eb113edd13ce5f74af26",
       "variants": [
         {
           "file": "logos/1720.png",
@@ -92,7 +92,7 @@
       "displayName": "49er",
       "file": "logos/49er.png",
       "format": "png",
-      "sha256": "91faecaba37656494c3f7e31b23b3bf0fcc9c5efd43136bfcfe3eaa1eb60666b",
+      "sha256": "81dbd3991738e481d072d119f19f598ed1dbfb37a2edc22618b2aad162831f32",
       "variants": [
         {
           "file": "logos/49er.png",
@@ -122,7 +122,7 @@
       "displayName": "AIB",
       "file": "logos/aib.png",
       "format": "png",
-      "sha256": "57568532146099e3a386e963f1740c46eb06be60ff3f638d436682c1596719a6",
+      "sha256": "3c8b9446d4ccf67dba3b5446bdbd48948dc5287fc0ca5fdff7146f396cc67f9f",
       "variants": [
         {
           "file": "logos/aib.png",
@@ -152,7 +152,7 @@
       "displayName": "Ballyholme Yacht Club",
       "file": "logos/ballyholme-yc.png",
       "format": "png",
-      "sha256": "cc4629bc5681ddf6b8f72b9a653ff38833da97806807358670340ae5321c78ca",
+      "sha256": "a84a554d08b23e3956d876f6b3cb36136625047cc4c90bbdb0adf565fb74ad9f",
       "variants": [
         {
           "file": "logos/ballyholme-yc.png",
@@ -185,7 +185,7 @@
       "displayName": "Baltimore Sailing Club",
       "file": "logos/baltimore-sc.png",
       "format": "png",
-      "sha256": "0e1df6f8d2a76d2426d332ece45279419fb2015fb14cde892741689489051371",
+      "sha256": "2d3560a74d4d23659028ad899f6ff2006686e618d65292f6b8ee6ff8340ada3e",
       "variants": [
         {
           "file": "logos/baltimore-sc.png",
@@ -218,7 +218,7 @@
       "displayName": "Blessington Sailing Club",
       "file": "logos/blessington-sc.png",
       "format": "png",
-      "sha256": "463b2684801a4ddc7c79458d79022de101dacc1f5ca3c4a2fa48013ccf5439b6",
+      "sha256": "5e73659cafd937ca25c707ebb321cf8f4a5d5d89f4f7655e30eb29efc0de68fe",
       "variants": [
         {
           "file": "logos/blessington-sc.png",
@@ -251,7 +251,7 @@
       "displayName": "Bray Sailing Club",
       "file": "logos/bray-sc.png",
       "format": "png",
-      "sha256": "ebba2193d7b0e77b4ccdd1696faca555f443156a4d0f82dffaafb2aa867e3ace",
+      "sha256": "aabd1683d70d35be12b79a7b14a6677a33e3eeb282d5ec875511ae4c1fe46dd4",
       "variants": [
         {
           "file": "logos/bray-sc.png",
@@ -284,7 +284,7 @@
       "displayName": "CH Marine",
       "file": "logos/ch-marine.png",
       "format": "png",
-      "sha256": "1d7edb14dcc18a5152b812e29b68f885165a8df7b20679947a831565beebcf6b",
+      "sha256": "f87bd0955478220b207c85ccc987ea2833c810814b282308348340c6e72bf47e",
       "variants": [
         {
           "file": "logos/ch-marine.png",
@@ -314,7 +314,7 @@
       "displayName": "Cork Week",
       "file": "logos/cork-week.png",
       "format": "png",
-      "sha256": "7181ae7542f2a9014fb3287ca8cfea7e3ab6ce1724d28d269c0deb8082a4ce91",
+      "sha256": "37549da3abd435f8808b0813cbd3ca756fba323323773adcf2499986a51b3cfe",
       "variants": [
         {
           "file": "logos/cork-week.png",
@@ -344,7 +344,7 @@
       "displayName": "Courtown Sailing Club",
       "file": "logos/courtown-sc.png",
       "format": "png",
-      "sha256": "02283517aac2e78dee239d2dd16e2c321d13ddcc1f118fafabe159e345338939",
+      "sha256": "ef0600906a49aa5d2fbda7114cf075e2f4c66e47f48be0d1e69d7dd169b34d3e",
       "variants": [
         {
           "file": "logos/courtown-sc.png",
@@ -377,7 +377,7 @@
       "displayName": "Dublin Bay Sailing Club",
       "file": "logos/dbsc.png",
       "format": "png",
-      "sha256": "b0843e02c6958adb56a7e7874fc4069d67243e8e081353be7cb90f1a9888b36d",
+      "sha256": "4581fae0a85521dfee0357c6edb886014ebb830d346b94e1c033b14d9fc8f7b0",
       "variants": [
         {
           "file": "logos/dbsc.png",
@@ -410,7 +410,7 @@
       "displayName": "Volvo Dún Laoghaire Regatta",
       "file": "logos/dlregatta.png",
       "format": "png",
-      "sha256": "d9c8661ac22e0d8a2e207be3d629aba680e5678093535df67a52e42e7df43a88",
+      "sha256": "8bb850eafaaf0897b3abe15d3047f80c2a62c005a9a7c852509be22f37409bf7",
       "variants": [
         {
           "file": "logos/dlregatta.png",
@@ -440,7 +440,7 @@
       "displayName": "Dubarry of Ireland",
       "file": "logos/dubarry.svg",
       "format": "svg",
-      "sha256": "8a44dc2360b9a5f02e2f53e18533b633c2a999c4745aeb75b8fb2368c6149639",
+      "sha256": "7de7dea238a6b2cd7e1a41de5a2ec2280728bc36b393428b0a16458231e28d09",
       "variants": [
         {
           "file": "logos/dubarry.svg",
@@ -467,7 +467,7 @@
       "displayName": "East Antrim Boat Club",
       "file": "logos/east-antrim-bc.png",
       "format": "png",
-      "sha256": "3ca852bb4b0c6af73b082f50b1727f7d65f14b94029ac42a3e173f8e30043ac4",
+      "sha256": "b1822f05bb19cf212e9664103c5df873bb05116efa2151a963ab9caba3e74b6e",
       "variants": [
         {
           "file": "logos/east-antrim-bc.png",
@@ -500,7 +500,7 @@
       "displayName": "Etchells",
       "file": "logos/etchells.png",
       "format": "png",
-      "sha256": "55448e9b6b8eafae4eae6516fae92a8ca25df1ac4e2f5f20c691fb86bc4c978b",
+      "sha256": "8ba3d204c0371adc9223ce224477ac8803e257c443a6f1699cc01525302770bf",
       "variants": [
         {
           "file": "logos/etchells.png",
@@ -530,7 +530,7 @@
       "displayName": "Fastnet Marine & Outdoor Education Centre",
       "file": "logos/fastnet-marine-oec.png",
       "format": "png",
-      "sha256": "a85bfbbf6336d5c99cb7449fe5f0734cfa605679cbdb67da5380fe8990fc8592",
+      "sha256": "0f5755bc3f7cb46bce9e820296c1d928ae28e8699f7c871b45231d8bc72de1e3",
       "variants": [
         {
           "file": "logos/fastnet-marine-oec.png",
@@ -563,7 +563,7 @@
       "displayName": "Fingal County Council",
       "file": "logos/fingal-county-council.png",
       "format": "png",
-      "sha256": "7ac19201e675f8c316b7f3579c1712c849d5576b5334dc4684751f371d1c8048",
+      "sha256": "b97008d8f19db9e247a5dd4283b1a194e2a04b18ce12d4f9eb7036a6e8d81534",
       "variants": [
         {
           "file": "logos/fingal-county-council.png",
@@ -593,7 +593,7 @@
       "displayName": "Fireball",
       "file": "logos/fireball.png",
       "format": "png",
-      "sha256": "1721c451dfd8f83bddf6af42fa6baaf7129e4899b54abbc40ef41f6cd19bc8b8",
+      "sha256": "ddc059ce80bf7fc9133c5eb291462c9479051b293d392a790d03d2aa2553e956",
       "variants": [
         {
           "file": "logos/fireball.png",
@@ -623,7 +623,7 @@
       "displayName": "Fireball Ireland",
       "file": "logos/fireball-ireland.png",
       "format": "png",
-      "sha256": "a012a5649380bc81662189090c0addd49aac002f4c4da84aab40e620c59812b9",
+      "sha256": "033e326abb305123ca0bb0bc5ec475aa00bf3ac009b384ffaff253b55b0510e8",
       "variants": [
         {
           "file": "logos/fireball-ireland.png",
@@ -653,7 +653,7 @@
       "displayName": "Foynes Yacht Club",
       "file": "logos/foynes-yc.png",
       "format": "png",
-      "sha256": "b3a5d84cfc36b0291b0b99f8cc62a04496912943264ca3e8ccafcefa5be822aa",
+      "sha256": "fb8d6588ee9b47fdf370eb37ecf234ec5dd07c33bbbee058d497a66a661bf3b1",
       "variants": [
         {
           "file": "logos/foynes-yc.png",
@@ -686,7 +686,7 @@
       "displayName": "Galway Bay Sailing Club",
       "file": "logos/galway-bay-sc.png",
       "format": "png",
-      "sha256": "6228f8e5d17662045163ed2076062232b3c51198661bbda3c6bcd419c14e8bb7",
+      "sha256": "91164bb71f68988be71c96267450509f500a4607d5d5c9f6f73c3f3b6eb30143",
       "variants": [
         {
           "file": "logos/galway-bay-sc.png",
@@ -719,7 +719,7 @@
       "displayName": "Garrykennedy Sailing Club",
       "file": "logos/garrykennedy-sc.png",
       "format": "png",
-      "sha256": "06064c29cd544f1fd7e54efdfcf96dd23b33de584538080bd25e27c33825f41b",
+      "sha256": "8f42efa04d7f85b41d66d17446d38f6d3084a52a8b25583d63a658f5f5b12412",
       "variants": [
         {
           "file": "logos/garrykennedy-sc.png",
@@ -752,7 +752,7 @@
       "displayName": "Gibney's of Malahide",
       "file": "logos/gibneys-of-malahide.png",
       "format": "png",
-      "sha256": "5a46294847795098869a4684949253efc3de22b4c8a12b391fcbddeb9af11712",
+      "sha256": "d78268edb7585d2e94f0e4460470e638fe7aa8d3fec26c876848a86fb47ac1de",
       "variants": [
         {
           "file": "logos/gibneys-of-malahide.png",
@@ -782,7 +782,7 @@
       "displayName": "Gill",
       "file": "logos/gill.svg",
       "format": "svg",
-      "sha256": "1f487cc8a6cac2e28259a03ef1efe122cb830558dc99a4bb4b55cd12ce7fd35c",
+      "sha256": "0a7c6f050448b06d18993a37d7a1d2c120b407bde46fc05efbed16493e2a680c",
       "variants": [
         {
           "file": "logos/gill.svg",
@@ -809,7 +809,7 @@
       "displayName": "Glandore Harbour Yacht Club",
       "file": "logos/glandore-hyc.png",
       "format": "png",
-      "sha256": "967bd9218b72b3280ba10308d6a69eff615b88be97b76534b52e42765520afd5",
+      "sha256": "f81ad17e59f1970ace8a8c3a05ae0ed5c38c28e77b08dd7fdaf62dcdfe14583b",
       "variants": [
         {
           "file": "logos/glandore-hyc.png",
@@ -842,7 +842,7 @@
       "displayName": "GP14",
       "file": "logos/gp14.png",
       "format": "png",
-      "sha256": "0fc63e0444e0ac2004658760631547e6eeea6dd8a02169a8dd837d7a2171a10f",
+      "sha256": "669549096f90af8a35c27843db35ad3ccfd5940381ce61e6dec9b060a25ab696",
       "variants": [
         {
           "file": "logos/gp14.png",
@@ -872,7 +872,7 @@
       "displayName": "GP14 Ireland",
       "file": "logos/gp14-ireland.png",
       "format": "png",
-      "sha256": "97335ebc653a8f3ceafd910bc03d4482bc579658fe2b5edcd41bed12a0eb53b0",
+      "sha256": "492d1bf5a6e56fbbeb7ba7449c47d4e960b71e2cfcc26baff4706b9a118e33a3",
       "variants": [
         {
           "file": "logos/gp14-ireland.png",
@@ -902,7 +902,7 @@
       "displayName": "Greystones Sailing Club",
       "file": "logos/greystones-sc.png",
       "format": "png",
-      "sha256": "cc1cbb813b1b4725ea63ffd987089f809a3461da54d7cb3881808a6221ff78d4",
+      "sha256": "7f19e6d267367cb76643167da5c051349cd1a019dea7857bf35cac63b698b8fc",
       "variants": [
         {
           "file": "logos/greystones-sc.png",
@@ -935,7 +935,7 @@
       "displayName": "Helly Hansen",
       "file": "logos/helly-hansen.png",
       "format": "png",
-      "sha256": "9c4115c56c12d0ed174f0172b125d13bddfb51d505cdd30d54a424e8ebac52ee",
+      "sha256": "e88af40a1f50117a949c7d2aac67572136af72afce5b7d3fdcdf700643e5dbb8",
       "variants": [
         {
           "file": "logos/helly-hansen.png",
@@ -965,7 +965,7 @@
       "displayName": "Henri-Lloyd",
       "file": "logos/henri-lloyd.svg",
       "format": "svg",
-      "sha256": "b7568b64d63e11e756b3cf0a10bb2187ec26c25ffa3c4728d1a31aa285a3c77a",
+      "sha256": "eb6f19143d0fb55a0b3dedfc292c81a53062bed5b99642031f5d8ecdaf52e750",
       "variants": [
         {
           "file": "logos/henri-lloyd.svg",
@@ -992,7 +992,7 @@
       "displayName": "Howth Seventeen Footer",
       "file": "logos/howth-17.png",
       "format": "png",
-      "sha256": "4ce144d4b31210f2f188113d90753148e7123e80b798df516cbcf39ecf01b25b",
+      "sha256": "5206ba55ce7ed05a862d1fc973ec9a756abdeab11b996b1bdd71c0a1975609af",
       "variants": [
         {
           "file": "logos/howth-17.png",
@@ -1022,7 +1022,7 @@
       "displayName": "Howth Yacht Club",
       "file": "logos/hyc.png",
       "format": "png",
-      "sha256": "85673df93b90f2bbb159f31e19a795c60467a24517952df2e478353970974425",
+      "sha256": "43e28b761092023ae25c59029afe262d6b33d13768ad63fe10d9c380b5679b05",
       "variants": [
         {
           "file": "logos/hyc.png",
@@ -1055,7 +1055,7 @@
       "displayName": "Irish Cruiser Racing Association",
       "file": "logos/icra.png",
       "format": "png",
-      "sha256": "55c2b158613c5315f31a727994b4a4aa87785f33f7a8889adf7d4c4fa5b6d8c6",
+      "sha256": "8f0cd7be0015c7fda6a49cfa73e5e5528dccd32ddb30c78dffc8e17f2b5e01ff",
       "variants": [
         {
           "file": "logos/icra.png",
@@ -1085,7 +1085,7 @@
       "displayName": "IDRA 14",
       "file": "logos/idra-14.png",
       "format": "png",
-      "sha256": "a7db90d8aa8272d7bd299388253c0096c9bcae8ab807c192a77ccaa636b6892f",
+      "sha256": "165218da47c0e243efa3274f7ef078babfd4f175dc35c1c75b6b948a6e43c9cb",
       "variants": [
         {
           "file": "logos/idra-14.png",
@@ -1142,7 +1142,7 @@
       "displayName": "2026 ILCA World Championships, Dublin Bay",
       "file": "logos/ilca-worlds-2026.png",
       "format": "png",
-      "sha256": "7424391d91c86b09a5d186010a0fee05beb00176b8dca701ff0d33bfab4b37a5",
+      "sha256": "d870245c04de88e84ce313c8b8fde69ea85384b562487490efea8f85f46f3e8b",
       "variants": [
         {
           "file": "logos/ilca-worlds-2026.png",
@@ -1172,7 +1172,7 @@
       "displayName": "Irish Optimist Dinghy Association (IODAI)",
       "file": "logos/iodai.png",
       "format": "png",
-      "sha256": "1aab1aa91ed5bcd0e56d8b8b1fcfe3b01a596e5d289289e4396194b2c9ef05af",
+      "sha256": "ac520cc4c2d7b774e42252fa2415d392f7a6b33193da53d29920493ac9df2454",
       "variants": [
         {
           "file": "logos/iodai.png",
@@ -1202,7 +1202,7 @@
       "displayName": "2026 Irish & Open Optimist National Championships, Royal Cork",
       "file": "logos/iodai-nats-2026.png",
       "format": "png",
-      "sha256": "984e20346ef0274d0693ada99573015534273100819e60d027f62fa6f773c23d",
+      "sha256": "7a40a56b3df9de5002d59ed066bb7576060ea88ce8cd2a89cc8ec8ef72ffd83d",
       "variants": [
         {
           "file": "logos/iodai-nats-2026.png",
@@ -1232,7 +1232,7 @@
       "displayName": "Irish Sailing",
       "file": "logos/irish-sailing.png",
       "format": "png",
-      "sha256": "9cbea8c69c02d58f837127f4271b5a498611f14852e893e4a364c1d4ef50588e",
+      "sha256": "ff9f255a1038401d70701c9ae330d4e78c950c8b0a0305a3db43814e4f024c46",
       "variants": [
         {
           "file": "logos/irish-sailing.png",
@@ -1262,7 +1262,7 @@
       "displayName": "ISORA",
       "file": "logos/isora.png",
       "format": "png",
-      "sha256": "ea6b46b49f1993fcff117fe52014f157a590a0c1b2b9d240de31e9d436d69f06",
+      "sha256": "d83cdd55efea77d77063a1cde789fe68aa9f58f5897db629f19788149d38cf5a",
       "variants": [
         {
           "file": "logos/isora.png",
@@ -1292,7 +1292,7 @@
       "displayName": "J/109",
       "file": "logos/j109.png",
       "format": "png",
-      "sha256": "e6f0e1fce8ad8d974223208d557ad46e33c045f83da6dc64760fdbef1b09703d",
+      "sha256": "f523ee2c4a8f1ae713ab09a461ee6dcaaf4d8fc112a5fd4c2383dde2a178536b",
       "variants": [
         {
           "file": "logos/j109.png",
@@ -1322,7 +1322,7 @@
       "displayName": "J/24",
       "file": "logos/j24.png",
       "format": "png",
-      "sha256": "af49d3df988fa5c48cc90abf53cfdb4b4ed13d0ed295fa658e2968969f308cb8",
+      "sha256": "fb121bc8faccc4a127f1f975eed56e025108d77c81e7a6180d20332239e07515",
       "variants": [
         {
           "file": "logos/j24.png",
@@ -1352,7 +1352,7 @@
       "displayName": "J/70",
       "file": "logos/j70.png",
       "format": "png",
-      "sha256": "f627cad2291bbb6fb6f217212ebf753bac5720ef26e906f5efd734bedd3dfc27",
+      "sha256": "f9cc97043d42953317cea69dc13182a3f296438e316f4407c664ee6a3393eda0",
       "variants": [
         {
           "file": "logos/j70.png",
@@ -1382,7 +1382,7 @@
       "displayName": "J/80",
       "file": "logos/j80.png",
       "format": "png",
-      "sha256": "ff8cff5db5670fb81d0783d4e342ebd5c43fe38253032c9e448e6dc26cc65213",
+      "sha256": "8df28cf9692bf57c11e85e10464e88e5a465d0a234d9b611f491b15f90400b9f",
       "variants": [
         {
           "file": "logos/j80.png",
@@ -1412,7 +1412,7 @@
       "displayName": "Killaloe Sailing Club",
       "file": "logos/killaloe-sc.png",
       "format": "png",
-      "sha256": "dc3bf10c6af6de7687ae48ca2b66c2cef3d96d6935c3e113993767a86cf5ba9b",
+      "sha256": "4c0acab18fc53fe5385272b7ad851fbd650eb0edf4bd8343e78ee404c51b16a1",
       "variants": [
         {
           "file": "logos/killaloe-sc.png",
@@ -1475,7 +1475,7 @@
       "displayName": "Lough Derg Yacht Club",
       "file": "logos/lough-derg-yc.png",
       "format": "png",
-      "sha256": "ad87c5c14458b4ef3a6b98f894ac284149875889e2fa8e38391d64307c4ed1d2",
+      "sha256": "e6478c516bfa511224254664bcc119bbdb1032a0ed835c88ccf10a1fa1743477",
       "variants": [
         {
           "file": "logos/lough-derg-yc.png",
@@ -1508,7 +1508,7 @@
       "displayName": "Lough Erne Yacht Club",
       "file": "logos/lough-erne-yc.png",
       "format": "png",
-      "sha256": "3faefe614d598b75b5da80770cbb386a01ff98aad0b6e506dbba229ddf17c260",
+      "sha256": "d915656c5fedca957cfbcc60b7533c27e948b3940c89fc44934c47bc04e6e354",
       "variants": [
         {
           "file": "logos/lough-erne-yc.png",
@@ -1541,7 +1541,7 @@
       "displayName": "Lough Ree Yacht Club",
       "file": "logos/lough-ree-yc.png",
       "format": "png",
-      "sha256": "4addf38349067736eb6fa24b191a61a5b87cefa0924be407e7dbce686f32236b",
+      "sha256": "0e001a30cb649e82ed80a850e8d8786f55b01140ee47f35513f236752352b3bb",
       "variants": [
         {
           "file": "logos/lough-ree-yc.png",
@@ -1574,7 +1574,7 @@
       "displayName": "Malahide Yacht Club",
       "file": "logos/malahide-yc.png",
       "format": "png",
-      "sha256": "1fa798f8ae987d44d242f58023662c5f5f48687e77c03b6372e331671b3ee5a8",
+      "sha256": "34dde0f7802ab54e7508e07ae779a2b38dfb42f94e79579793f4ebd8b445e52d",
       "variants": [
         {
           "file": "logos/malahide-yc.png",
@@ -1607,7 +1607,7 @@
       "displayName": "Mayo Sailing Club",
       "file": "logos/mayo-sc.png",
       "format": "png",
-      "sha256": "ff7f59f83bb0192bd04012d3cdc53447877571335efb3588cf90fe78c9c71e22",
+      "sha256": "16c6ad436194e8f0f3c5b5a2f5e41629b595e767de38cc764160f4fce4f54993",
       "variants": [
         {
           "file": "logos/mayo-sc.png",
@@ -1640,7 +1640,7 @@
       "displayName": "Melges 15",
       "file": "logos/melges-15.png",
       "format": "png",
-      "sha256": "3ce0a0f46b01011c61479b98779d9579c32a0ed03469bbc072888003909dfa55",
+      "sha256": "3f1cae9e676e5d23ab3d95852439624293ef67e133b96780fff72d25d1c57cd8",
       "variants": [
         {
           "file": "logos/melges-15.png",
@@ -1670,7 +1670,7 @@
       "displayName": "Dublin Bay Mermaid",
       "file": "logos/mermaid.png",
       "format": "png",
-      "sha256": "696a740a19ba0fdff50e77e9231285876c11bbd9c74d37480174daeb51f6d4f9",
+      "sha256": "008d8823b095ba17915e2680a0d57cb3b577b501a272c197d6609e174edd3285",
       "variants": [
         {
           "file": "logos/mermaid.png",
@@ -1700,7 +1700,7 @@
       "displayName": "International Mirror",
       "file": "logos/mirror.png",
       "format": "png",
-      "sha256": "b67242dc66b57a71327fab60cd4a7dae641cc38cfc3e4e9bde090a7f455c8ec1",
+      "sha256": "d28a4e4c8d6691e8c7b5dddf6a3f5d4188898392419e79758a68e12e093df1f0",
       "variants": [
         {
           "file": "logos/mirror.png",
@@ -1757,7 +1757,7 @@
       "displayName": "International Moth",
       "file": "logos/moth.png",
       "format": "png",
-      "sha256": "4ecfd91fcaede6453c2592c25a5ca77b9c76fd97dcb6c11469b10d67dce61735",
+      "sha256": "68d6e4f2e0e18eea18f2f02f0e3bc1ba0e3eece166dbbdd7500f85eb38f9d560",
       "variants": [
         {
           "file": "logos/moth.png",
@@ -1787,7 +1787,7 @@
       "displayName": "Mullingar Sailing Club",
       "file": "logos/mullingar-sc.png",
       "format": "png",
-      "sha256": "741cca7e56b0fd0668b4f0d5b96737bb324dafdd163458319188eb97b055713c",
+      "sha256": "5414493ccb4c7eb1ea1900ccd24e671b1500f14a7fd668ba134a7ad39a82944d",
       "variants": [
         {
           "file": "logos/mullingar-sc.png",
@@ -1820,7 +1820,7 @@
       "displayName": "Musto",
       "file": "logos/musto.svg",
       "format": "svg",
-      "sha256": "e682642fcec148a6da05fb2142fab817ee782361dc327c5cb1756b54e5650495",
+      "sha256": "e41d6800b8644921fbdf5ab140566443390940e1d25f3e7f9a7911986dfab2f2",
       "variants": [
         {
           "file": "logos/musto.svg",
@@ -1847,7 +1847,7 @@
       "displayName": "National Yacht Club",
       "file": "logos/national-yc.png",
       "format": "png",
-      "sha256": "18df8c2f5cff5282cc24086e0270887da75dedda4001685bd4e43bb736d89b5d",
+      "sha256": "dc6e18bc97bb6208e5cfdc1aad685df8dbbd70a5dd7a634b5006d436eb48aacf",
       "variants": [
         {
           "file": "logos/national-yc.png",
@@ -1880,7 +1880,7 @@
       "displayName": "North Sails",
       "file": "logos/north-sails.svg",
       "format": "svg",
-      "sha256": "a69116c9c935b0f220fc128d78c7733702524fae2c5a94efd93760fae52b3214",
+      "sha256": "409948098ac50436cc61803f23844f0192d15b46c59114bc004730ee4f641fe6",
       "variants": [
         {
           "file": "logos/north-sails.svg",
@@ -1907,7 +1907,7 @@
       "displayName": "Offshore Racing Congress (ORC)",
       "file": "logos/orc.png",
       "format": "png",
-      "sha256": "15b91fe36e050eb07e65ddb6ed05619586c46dd9ac7112b05361bafadf9b8a94",
+      "sha256": "8daca50ee8510f4c616282388e94df5d5ad0600eadfcc7e4cf4a48d338c0883e",
       "variants": [
         {
           "file": "logos/orc.png",
@@ -1937,7 +1937,7 @@
       "displayName": "ORC Ireland",
       "file": "logos/orc-ireland.png",
       "format": "png",
-      "sha256": "53d54ec0dce3b1b59fb782b3920deb6528dd32979d284ab751339a453edeedc2",
+      "sha256": "a6b12682f7de67848eb8e3736ce8f87fa59e5f4677d571b8f0a3742ec5ae9994",
       "variants": [
         {
           "file": "logos/orc-ireland.png",
@@ -1967,7 +1967,7 @@
       "displayName": "Provident",
       "file": "logos/provident.png",
       "format": "png",
-      "sha256": "32015d2a79ea7bbcd34c9e434d0ce869c12ad2d29ad822c0152ae2f1270f40c1",
+      "sha256": "5892f699933fabb5bb52a62d104428307e953e04b7d85934d9de4d083dc0deb4",
       "variants": [
         {
           "file": "logos/provident.png",
@@ -2024,7 +2024,7 @@
       "displayName": "RBC Brewin Dolphin",
       "file": "logos/rbc-brewin-dolphin.png",
       "format": "png",
-      "sha256": "bff7356a5d26f5447a8604fd7c07155e8fd95bbfe0a3a8b8e144c72626051e0b",
+      "sha256": "714b1543a97e6e956b2764616df37c99dba575c235ce6c0f64f872a187851245",
       "variants": [
         {
           "file": "logos/rbc-brewin-dolphin.png",
@@ -2081,7 +2081,7 @@
       "displayName": "Royal Irish Yacht Club",
       "file": "logos/riyc.png",
       "format": "png",
-      "sha256": "44e57fb4081add769f507a6863d2403eefc368893cf66a8c5e1b542edd44aca8",
+      "sha256": "14527fd22cfc00e043feed25b191169664c9c226448aae74363cfa48cd6201b5",
       "variants": [
         {
           "file": "logos/riyc.png",
@@ -2114,7 +2114,7 @@
       "displayName": "Rooster",
       "file": "logos/rooster.png",
       "format": "png",
-      "sha256": "9c8cf6961fdc6a140543092df357022ad3a5ceebb6cc07638016236d5e91fba0",
+      "sha256": "78e17368cb98b93702b5d41e1b576fbc030b4e253f8658aa46378cf426eee0b0",
       "variants": [
         {
           "file": "logos/rooster.png",
@@ -2144,7 +2144,7 @@
       "displayName": "Round Ireland Yacht Race",
       "file": "logos/round-ireland.png",
       "format": "png",
-      "sha256": "3c1aa7191aaed2fff3957ea5b01f27607c4fd4a61b8caa0dee727e72c1352250",
+      "sha256": "db6ff7249477ce804cccd1a6e27f07bd2db50805e6d7fbea35d3795ff611e5ef",
       "variants": [
         {
           "file": "logos/round-ireland.png",
@@ -2204,7 +2204,7 @@
       "displayName": "RS Feva",
       "file": "logos/rs-feva.png",
       "format": "png",
-      "sha256": "e693a6fe315073005c03e419f0e6d4b4e2b9c2817b3de7b1aa119a6c46e1ba51",
+      "sha256": "91fe8b0da0055e3828b663f53b858c633519d7e47620edd89ec042490699a322",
       "variants": [
         {
           "file": "logos/rs-feva.png",
@@ -2234,7 +2234,7 @@
       "displayName": "RS200",
       "file": "logos/rs200.png",
       "format": "png",
-      "sha256": "e91dafc803404d00666092ad2292a674e7372d1d0cd593a722a23e8fcda64bd7",
+      "sha256": "f99570c0f0a5f29d405fcf521bc76851e478a6ff3df64a213a32b250e4d45bc3",
       "variants": [
         {
           "file": "logos/rs200.png",
@@ -2264,7 +2264,7 @@
       "displayName": "RS400",
       "file": "logos/rs400.png",
       "format": "png",
-      "sha256": "773769ccc32a2ab85f5b548e583913f06cce4a0fb5044ef697ad13d90b1001c0",
+      "sha256": "3eae6afdb4c06b0d7fbb3c38d05dd42c2bdbc2dfd4484514c5133ce3cc157d5f",
       "variants": [
         {
           "file": "logos/rs400.png",
@@ -2294,7 +2294,7 @@
       "displayName": "Royal St. George Yacht Club",
       "file": "logos/rsgyc.png",
       "format": "png",
-      "sha256": "5840bc92e3818f192b39f7d977be9f9a058c8e855d36d3e6ef7d4b249df66719",
+      "sha256": "1552fb0b69ff454bc02240baf70b77394b6dee8aae14b5ede5edbb49f4708895",
       "variants": [
         {
           "file": "logos/rsgyc.png",
@@ -2327,7 +2327,7 @@
       "displayName": "Ruffian",
       "file": "logos/ruffian.png",
       "format": "png",
-      "sha256": "5e027358797bd1905257fbc6a3b983d808ca708bd6075e44eb3a3002cf494665",
+      "sha256": "4f59e4701abb8d09fd354d8af611486a0a498a00b1d5b5da207db00568b538c5",
       "variants": [
         {
           "file": "logos/ruffian.png",
@@ -2357,7 +2357,7 @@
       "displayName": "SB20",
       "file": "logos/sb20.png",
       "format": "png",
-      "sha256": "8a968a49d1b36a546e18b58fa068ea5d48722ce4d7c1d0cfcbf9ec86c7818ceb",
+      "sha256": "fbd67204bcbe3c78f9becd511e9bfbea5d30908e03134f67ee5f8ac4feaacc8d",
       "variants": [
         {
           "file": "logos/sb20.png",
@@ -2387,7 +2387,7 @@
       "displayName": "Schull Harbour Sailing Club",
       "file": "logos/schull-harbour-sc.png",
       "format": "png",
-      "sha256": "2ecb616de29683a3660e2b21532b7d6bdc73d0067f382014224b6498146d3b69",
+      "sha256": "d22e0ad5c34151f374222ef4db9ffc8b607bfadff5b566d40bdc88bddc30e55e",
       "variants": [
         {
           "file": "logos/schull-harbour-sc.png",
@@ -2420,7 +2420,7 @@
       "displayName": "Shannon One Design",
       "file": "logos/shannon-one-design.png",
       "format": "png",
-      "sha256": "4672c42a3b3171cddb24bae68ff54515a92f01afb3a46ced8536031058db3859",
+      "sha256": "e4a99976e6e787d729668acde457a03ed54ab2f674ee7f33fc89d3ef1d0a446c",
       "variants": [
         {
           "file": "logos/shannon-one-design.png",
@@ -2450,7 +2450,7 @@
       "displayName": "Sigma 33",
       "file": "logos/sigma-33.png",
       "format": "png",
-      "sha256": "3d723d025d106247afcbd30bb79a84674ea3ece3c32ec77cd253ed329608605f",
+      "sha256": "c5ee5d1bfbb1e168b137ab96a14a192c1f7354daa862f4064e5f80f9b585968d",
       "variants": [
         {
           "file": "logos/sigma-33.png",
@@ -2480,7 +2480,7 @@
       "displayName": "Skerries Sailing Club",
       "file": "logos/skerries-sc.png",
       "format": "png",
-      "sha256": "83fed733ea87ee8d4c7eb702bb221047a9e2bcaf549a13459e253e3c9ff1c14b",
+      "sha256": "00994dd0d1dd3a8814588ca2dd14260f495a019da73491f83805b3da0c656cda",
       "variants": [
         {
           "file": "logos/skerries-sc.png",
@@ -2513,7 +2513,7 @@
       "displayName": "Sligo Yacht Club",
       "file": "logos/sligo-yc.png",
       "format": "png",
-      "sha256": "2c19f013529efb2c3b2853af5c5521e0a4f9c5dc882b997fd253dbbd5e1eb89e",
+      "sha256": "6fce55d4402f3f910935f4ff01c27809b42cdc02e9670526a17a195f3f296ca3",
       "variants": [
         {
           "file": "logos/sligo-yc.png",
@@ -2546,7 +2546,7 @@
       "displayName": "Sovereign's Cup",
       "file": "logos/sovereigns-cup.png",
       "format": "png",
-      "sha256": "ccbd0d40056956982e15419926d7a84cca864370b8399b2352bfb8435d1229d5",
+      "sha256": "37fe41a32a4e2b3f7640a12d28b9e07d2330d985d328e5e2ec4d02abb12e47ea",
       "variants": [
         {
           "file": "logos/sovereigns-cup.png",
@@ -2576,7 +2576,7 @@
       "displayName": "Squib",
       "file": "logos/squib.png",
       "format": "png",
-      "sha256": "b96cd50eb17951b85b8530f797cf58f2cddbfb491596dffbb7d6cc26c688b470",
+      "sha256": "64126f8e3f8c138759c5698346368fb7425c374fde76d3431c65c936a2f98ea8",
       "variants": [
         {
           "file": "logos/squib.png",
@@ -2606,7 +2606,7 @@
       "displayName": "Strangford Lough Yacht Club",
       "file": "logos/strangford-lough-yc.png",
       "format": "png",
-      "sha256": "6e3f0b5ac66855f64c779b204f68e0b77dce5334bc272695f3178b8a3bc670cd",
+      "sha256": "c2059a9aa6ee353abc28a2a7665375836d28a9d7e3ac51813da19b31db200b1c",
       "variants": [
         {
           "file": "logos/strangford-lough-yc.png",
@@ -2639,7 +2639,7 @@
       "displayName": "Sutton Dinghy Club",
       "file": "logos/sutton-dc.png",
       "format": "png",
-      "sha256": "2a91fa3f56e1594ba5adbc42bb170df396811c49f62cfa03ee2931f24a255d62",
+      "sha256": "2100f8d2b6b379e3423b1875d540b80d7d49d909c67f66108e44d166bbde6589",
       "variants": [
         {
           "file": "logos/sutton-dc.png",
@@ -2699,7 +2699,7 @@
       "displayName": "Topper GBR",
       "file": "logos/topper-gbr.png",
       "format": "png",
-      "sha256": "8e943b83de74aba949ea027acb49b655f4b84143b5e3aa4d5f76e0c70b4114e7",
+      "sha256": "e79fc110bcc1ca925dd9155e31d0904b2ef7461df342b596b0716c2f6ab1cda7",
       "variants": [
         {
           "file": "logos/topper-gbr.png",
@@ -2729,7 +2729,7 @@
       "displayName": "Topper Ireland",
       "file": "logos/topper-ireland.png",
       "format": "png",
-      "sha256": "a314d2cc84c03641c13331c49c350d56e1237ae06c1d25eeb927e62de803bc47",
+      "sha256": "8c3f2629a258d4c71ec5a22e492e233fb14c32f1543a5f5b5a557500fc98b37d",
       "variants": [
         {
           "file": "logos/topper-ireland.png",
@@ -2759,7 +2759,7 @@
       "displayName": "Viking Marine",
       "file": "logos/viking-marine.png",
       "format": "png",
-      "sha256": "fdc6ddc5fb81371e924f54510d52675d1f71bacd42d2bd7dc061720b8aa11a9a",
+      "sha256": "90b0ad35848564a81c9f015ca52a39b923d8a194cf952284324e946aa171b7cd",
       "variants": [
         {
           "file": "logos/viking-marine.png",
@@ -2789,7 +2789,7 @@
       "displayName": "Volvo",
       "file": "logos/volvo.svg",
       "format": "svg",
-      "sha256": "22b9f85ebf48e314a38f59cd697c8819c1453830a0d71a328db298a6b3787132",
+      "sha256": "6a60caa26d4f74375949e26bd91b56157f8b99bdc6b32a0eeae6a8311d256786",
       "variants": [
         {
           "file": "logos/volvo.svg",
@@ -2816,7 +2816,7 @@
       "displayName": "WASZP",
       "file": "logos/waszp.png",
       "format": "png",
-      "sha256": "b7a7a341a98345bb3b1bdae4e70572b05337d7e782700091040a5d2acab944c8",
+      "sha256": "d0295626555c4ccefb00eecf5c1dbf580857d364bff114a0cf1345a0b704aec0",
       "variants": [
         {
           "file": "logos/waszp.png",
@@ -2846,7 +2846,7 @@
       "displayName": "Water Wags",
       "file": "logos/water-wags.png",
       "format": "png",
-      "sha256": "e250015c637d77599636f0a0bc804ccd9232cea2786dc8ae0c5df768fb84abd1",
+      "sha256": "3df320de38582e3e7e943e481c0492644777ec14dd66d47977179fbdc8654d04",
       "variants": [
         {
           "file": "logos/water-wags.png",
@@ -2876,7 +2876,7 @@
       "displayName": "Waterford Harbour Sailing Club",
       "file": "logos/waterford-harbour-sc.png",
       "format": "png",
-      "sha256": "524756648e7ab945acd0fb29b59e0b18daa7912f8e3945c2c11501dd9d18e5dc",
+      "sha256": "78507196fa9412c66f76106a6ede15b0b64bdaf92c9915d36229f90cadfcd212",
       "variants": [
         {
           "file": "logos/waterford-harbour-sc.png",
@@ -2909,7 +2909,7 @@
       "displayName": "Wave Regatta",
       "file": "logos/wave-regatta.png",
       "format": "png",
-      "sha256": "e96d0e04a6fbaca0db2bceb0b142c3ee3f39bc59d13721421ab0bf8765ff437b",
+      "sha256": "ce677370b12ef851e406b94889a5271cc016617c14020328c6ba721a943fb981",
       "variants": [
         {
           "file": "logos/wave-regatta.png",
@@ -2939,7 +2939,7 @@
       "displayName": "Wexford Harbour Boat & Tennis Club",
       "file": "logos/whbtc.png",
       "format": "png",
-      "sha256": "44679aacf7de861fba863cc21e443f54af9bcf3552235c8b67fb66d4881c662a",
+      "sha256": "1fcf4a5485a1d99fc7e9b2e1c70b748e679727f0fc8d4d9688e2e8a96d9bd025",
       "variants": [
         {
           "file": "logos/whbtc.png",
@@ -2972,7 +2972,7 @@
       "displayName": "Wicklow Sailing Club",
       "file": "logos/wicklow-sc.png",
       "format": "png",
-      "sha256": "63e6fbd0b6c8554141b5c339519a5c9ac16642578aa6f5d6c6963157fa4a33ad",
+      "sha256": "bbacb6634e885528b52db756640156e5d75f2ff19c015eafa73b922f91a74208",
       "variants": [
         {
           "file": "logos/wicklow-sc.png",
@@ -3005,7 +3005,7 @@
       "displayName": "WIORA",
       "file": "logos/wiora.png",
       "format": "png",
-      "sha256": "594761594a10bb8bcb4c905e79640bf114571025834570062256b49768e98e76",
+      "sha256": "ad8ea83a4013e41496a55df2161e618555a664a628c6e2e522c874d59beaeebc",
       "variants": [
         {
           "file": "logos/wiora.png",
