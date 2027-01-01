@@ -7,6 +7,7 @@ defined in one place.
 
 from __future__ import annotations
 
+import hashlib
 from pathlib import Path
 from typing import Any
 
@@ -36,6 +37,18 @@ VALID_QUALITY = {"ok", "provisional"}
 # class association or a sponsor (nor a regatta, which may move between clubs).
 POSITIONED_CLASSES = {"sailing-club", "venue"}
 POSITION_LIMITS = {"lat": 90, "lng": 180}
+
+
+def sha256_file(path: Path) -> str:
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def normalised_files(asset: dict[str, Any]) -> list[Path]:
+    """The file(s) 02_normalise.py leaves for a provenance record, primary first."""
+    eid = asset["id"]
+    if asset["fetchedFormat"] == "svg":
+        return [LOGOS_DIR / f"{eid}.svg"]
+    return [LOGOS_DIR / f"{eid}.png", LOGOS_DIR / f"{eid}.small.png"]
 
 
 def load_registry() -> dict[str, Any]:

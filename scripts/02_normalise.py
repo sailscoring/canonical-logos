@@ -9,24 +9,26 @@ Format and size only — NEVER recolour, crop into, or restyle a mark.
     cap the longest edge, force a transparent RGBA PNG, strip metadata, and
     write a small derivative (<id>.small.png) for the ~100 px header slot.
 
-Operates on whatever is in logos/; idempotent. Rasters are rewritten as PNG, so
-a converted original (e.g. <id>.jpg) is removed in favour of <id>.png.
+Works through data/provenance.json, and only on the assets 01_fetch.py has just
+written: those without a normalisedSha256, which is added here once the file is
+done. Rasters are rewritten as PNG, so a converted original (e.g. <id>.jpg) is
+removed in favour of <id>.png.
 """
 
 from __future__ import annotations
 
+import json
 import subprocess
 import sys
 from pathlib import Path
 
-from _registry import LOGOS_DIR, REPO_ROOT
+from _registry import PROVENANCE_PATH, REPO_ROOT, normalised_files, sha256_file
 from PIL import Image
 
 # The locally installed, pinned SVGO; never a global one of some other version.
 SVGO = REPO_ROOT / "node_modules" / ".bin" / "svgo"
 MAX_EDGE = 512  # longest edge of the primary raster
 SMALL_EDGE = 200  # longest edge of the header derivative (~100px slot, retina)
-RASTER_EXTS = {".png", ".jpg", ".jpeg", ".gif", ".webp", ".bmp"}
 
 
 def _normalise_svg(path: Path) -> None:
@@ -67,28 +69,30 @@ def _normalise_raster(path: Path) -> None:
 
 
 def main() -> int:
-    if not LOGOS_DIR.is_dir():
-        print("no logos/ directory — run 01_fetch.py first.")
-        return 0
+    if not PROVENANCE_PATH.is_file():
+        print("no data/provenance.json — run 01_fetch.py first.", file=sys.stderr)
+        return 1
     if not SVGO.is_file():
         print("SVGO is not installed — run `npm ci` first.", file=sys.stderr)
         return 1
 
-    count = 0
-    for path in sorted(LOGOS_DIR.iterdir()):
-        if path.name == ".gitkeep" or ".small." in path.name:
-            continue
-        suffix = path.suffix.lower()
-        if suffix == ".svg":
+    provenance = json.loads(PROVENANCE_PATH.read_text(encoding="utf-8"))
+    todo = [a for a in provenance["assets"] if "normalisedSha256" not in a]
+    for asset in todo:
+        path = REPO_ROOT / asset["file"]
+        if asset["fetchedFormat"] == "svg":
             _normalise_svg(path)
-        elif suffix in RASTER_EXTS:
-            _normalise_raster(path)
         else:
-            print(f"  skip: {path.name} (not a recognised asset)", file=sys.stderr)
-            continue
-        count += 1
+            _normalise_raster(path)
+        asset["normalisedSha256"] = sha256_file(normalised_files(asset)[0])
 
-    print(f"normalised {count} asset(s).")
+    # Written once, at the end: if a file above fails, none is marked as done and
+    # the next fetch writes them all again.
+    if todo:
+        PROVENANCE_PATH.write_text(
+            json.dumps(provenance, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
+        )
+    print(f"normalised {len(todo)} asset(s), left {len(provenance['assets']) - len(todo)} as is.")
     return 0
 
 

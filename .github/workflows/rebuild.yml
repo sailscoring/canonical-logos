@@ -49,80 +49,26 @@ jobs:
       - name: Tests
         run: uv run pytest -q
 
-      # Only open a PR on a *real* upstream change. The re-fetch/normalise
-      # toolchain (Pillow/zlib, SVGO) can re-encode an unchanged asset to
-      # byte-different output — a PNG whose pixels are identical, just packed
-      # differently — and the manifest carries a byte-derived sha256 plus moving
-      # timestamps for every entry. Comparing raw bytes/hashes trips on that
-      # noise every run (see the 2026-07 run that flagged all 52 logos, all
-      # pixel-identical). So: decode PNGs and compare *pixels*, byte-compare
-      # SVGs, and ignore timestamps + sha256 in the JSON. Structural manifest
-      # changes (added/removed entry, new source or quality flag) still survive.
-      - name: Detect semantic changes
+      # Only open a PR when a logo or its record has changed. 01_fetch.py leaves
+      # logos/ alone for an asset whose upstream bytes are the same, and the JSON
+      # holds the hash of every asset, so the JSON answers this on its own. Only
+      # the time of the run has to be left out.
+      - name: Detect changes
         id: diff
         run: |
           uv run python <<'EOF'
-          import io, json, os, subprocess
+          import json, os, subprocess
           from pathlib import Path
-          from PIL import Image, ImageChops
 
-          JSON_PATHS = ["data/manifest.json", "data/unresolved.json", "data/provenance.json"]
-          IGNORE_KEYS = {"generatedAt", "retrievedAt", "sha256"}
+          changed = []
+          for path in ["data/manifest.json", "data/unresolved.json", "data/provenance.json"]:
+              old = json.loads(subprocess.check_output(["git", "show", f"HEAD:{path}"]))
+              new = json.loads(Path(path).read_text(encoding="utf-8"))
+              del old["generatedAt"], new["generatedAt"]
+              if old != new:
+                  changed.append(path)
 
-          def strip(obj):
-              if isinstance(obj, dict):
-                  return {k: strip(v) for k, v in obj.items() if k not in IGNORE_KEYS}
-              if isinstance(obj, list):
-                  return [strip(x) for x in obj]
-              return obj
-
-          def canon(raw):
-              return json.dumps(strip(json.loads(raw)), sort_keys=True, ensure_ascii=False)
-
-          def head_bytes(path):
-              try:
-                  return subprocess.check_output(
-                      ["git", "show", f"HEAD:{path}"], stderr=subprocess.DEVNULL)
-              except subprocess.CalledProcessError:
-                  return None
-
-          json_changed = []
-          for p in JSON_PATHS:
-              now = Path(p).read_bytes() if Path(p).is_file() else None
-              old = head_bytes(p)
-              if (canon(now) if now is not None else None) != (canon(old) if old is not None else None):
-                  json_changed.append(p)
-
-          def pixels_differ(path):
-              old = head_bytes(path)
-              new = Path(path).read_bytes() if Path(path).is_file() else None
-              if (old is None) != (new is None):
-                  return True  # asset added or removed
-              a = Image.open(io.BytesIO(old)).convert("RGBA")
-              b = Image.open(io.BytesIO(new)).convert("RGBA")
-              if a.size != b.size:
-                  return True
-              # NB: don't use ImageChops.difference(...).getbbox() — on RGBA it
-              # defaults to alpha_only=True (Pillow >=11), so a pure recolour
-              # (RGB changes, alpha unchanged) reads as "no difference". Check
-              # every channel's extrema instead.
-              extrema = ImageChops.difference(a, b).getextrema()
-              return any(hi > 0 for _lo, hi in extrema)
-
-          asset_changed = []
-          for f in subprocess.check_output(
-                  ["git", "diff", "--name-only", "HEAD", "--", "logos/"], text=True).split():
-              if f.endswith(".html"):
-                  continue  # generated landing page; only its timestamp line moves
-              if f.endswith(".png"):
-                  if pixels_differ(f):
-                      asset_changed.append(f)
-              else:
-                  asset_changed.append(f)  # SVG or anything else: a byte diff is real
-
-          changed = bool(json_changed or asset_changed)
-          print("structural JSON changes:", json_changed or "none")
-          print("visual/asset changes:  ", asset_changed or "none")
+          print("changed:", changed or "none")
           with open(os.environ["GITHUB_OUTPUT"], "a") as fh:
               fh.write(f"changed={'true' if changed else 'false'}\n")
           EOF
@@ -138,9 +84,10 @@ jobs:
           body: |
             Automated rebuild from `.github/workflows/rebuild.yml`.
 
-            An upstream logo has changed since the last commit. Review the diff
-            in `data/` / `logos/`, confirm the new artwork is the official mark
-            (and not, say, a placeholder or an outage page), and merge to publish.
+            An upstream logo has changed since the last commit, or could not be
+            fetched. Only the logos that changed are in the diff. Confirm the new
+            artwork is the official mark (and not, say, a placeholder or an outage
+            page), and merge to publish.
 
             Run logs: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
           labels: |

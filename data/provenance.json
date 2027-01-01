@@ -8,7 +8,8 @@
       "file": "logos/world-sailing.svg",
       "fetchedFormat": "svg",
       "rawSha256": "b978737df30e5dbdc7bd9b90ebee290fab84f084cce2883c62e6084667765c64",
-      "retrievedAt": "2026-06-06T22:47:04Z"
+      "retrievedAt": "2026-06-06T22:47:04Z",
+      "normalisedSha256": "50997c96bda17c309b908647f54b13b30d7e15377319dd4b3c971855f9bc004c"
     },
     {
       "id": "irish-sailing",
@@ -16,7 +17,8 @@
       "file": "logos/irish-sailing.png",
       "fetchedFormat": "png",
       "rawSha256": "438df44977394b4354f52f8faa2f21e88d0ffbfe8f0ffa67a0e9d2c22a6372c9",
-      "retrievedAt": "2026-06-06T20:07:56Z"
+      "retrievedAt": "2026-06-06T20:07:56Z",
+      "normalisedSha256": "9cbea8c69c02d58f837127f4271b5a498611f14852e893e4a364c1d4ef50588e"
     },
     {
       "id": "orc",
@@ -24,7 +26,8 @@
       "file": "logos/orc.png",
       "fetchedFormat": "png",
       "rawSha256": "93e8552b9c92962dc60956ac90d329a33f0f6f39a9a14ebe64b524a68c8eb289",
-      "retrievedAt": "2026-09-14T10:37:53Z"
+      "retrievedAt": "2026-09-14T10:37:53Z",
+      "normalisedSha256": "15b91fe36e050eb07e65ddb6ed05619586c46dd9ac7112b05361bafadf9b8a94"
     },
     {
       "id": "orc-ireland",
@@ -32,7 +35,8 @@
       "file": "logos/orc-ireland.png",
       "fetchedFormat": "png",
       "rawSha256": "8dd3f5e1f308bc2f40369187583ae69b40b9c78a6f66c480257ce9bfb66d4ae2",
-      "retrievedAt": "2026-09-14T10:39:16Z"
+      "retrievedAt": "2026-09-14T10:39:16Z",
+      "normalisedSha256": "53d54ec0dce3b1b59fb782b3920deb6528dd32979d284ab751339a453edeedc2"
     },
     {
       "id": "hyc",
@@ -40,7 +44,8 @@
       "file": "logos/hyc.png",
       "fetchedFormat": "png",
       "rawSha256": "776c4f0547fef7b17ca77ef752d2d4fc12748b4679c14ae3a2373ff7ee5c85e0",
-      "retrievedAt": "2026-06-06T22:13:39Z"
+      "retrievedAt": "2026-06-06T22:13:39Z",
+      "normalisedSha256": "85673df93b90f2bbb159f31e19a795c60467a24517952df2e478353970974425"
     },
     {
       "id": "dbsc",
@@ -48,7 +53,8 @@
       "file": "logos/dbsc.png",
       "fetchedFormat": "png",
       "rawSha256": "4104862fbd38b8647ae5d872f914fcd76830deedd8d69dde9a39fe4e9da96c8e",
-      "retrievedAt": "2026-06-06T22:44:45Z"
+      "retrievedAt": "2026-06-06T22:44:45Z",
+      "normalisedSha256": "b0843e02c6958adb56a7e7874fc4069d67243e8e081353be7cb90f1a9888b36d"
     },
     {
       "id": "ilca",
@@ -56,7 +62,8 @@
       "file": "logos/ilca.svg",
       "fetchedFormat": "svg",
       "rawSha256": "d3bfc71f57b1c51874ef3f3e38f798043eddb44821ecd4320270eea110416ebb",
-      "retrievedAt": "2026-06-06T20:07:56Z"
+      "retrievedAt": "2026-06-06T20:07:56Z",
+      "normalisedSha256": "eb0391149be888cf1b37d969cce7a07afc34c8e08e791dd7e9101d604cfb8332"
     },
     {
       "id": "iodai",
@@ -64,7 +71,8 @@
       "file": "logos/iodai.png",
       "fetchedFormat": "png",
       "rawSha256": "2ea03eb928c79fc5f67370d2fcd72271c11e465196adac028d2c18d45cb620c2",
-      "retrievedAt": "2026-06-06T23:08:50Z"
+      "retrievedAt": "2026-06-06T23:08:50Z",
+      "normalisedSha256": "1aab1aa91ed5bcd0e56d8b8b1fcfe3b01a596e5d289289e4396194b2c9ef05af"
     },
     {
       "id": "gp14",
@@ -72,7 +80,8 @@
       "file": "logos/gp14.png",
       "fetchedFormat": "png",
       "rawSha256": "e8d7cb5d84cfcfec0c39cb32b6cdb290f4525d57f9697bfb6473e26ce1424840",
-      "retrievedAt": "2026-06-07T11:18:03Z"
+      "retrievedAt": "2026-06-07T11:18:03Z",
+      "normalisedSha256": "0fc63e0444e0ac2004658760631547e6eeea6dd8a02169a8dd837d7a2171a10f"
     },
     {
       "id": "gp14-ireland",
@@ -80,7 +89,8 @@
       "file": "logos/gp14-ireland.png",
       "fetchedFormat": "png",
       "rawSha256": "92226319352c9db09a01325d32893e9183c45d428c11c6fc94bfd585ce06989c",
-      "retrievedAt": "2026-06-07T11:36:22Z"
+      "retrievedAt": "2026-06-07T11:36:22Z",
+      "normalisedSha256": "97335ebc653a8f3ceafd910bc03d4482bc579658fe2b5edcd41bed12a0eb53b0"
     },
     {
       "id": "fireball",
@@ -88,7 +98,8 @@
       "file": "logos/fireball.png",
       "fetchedFormat": "png",
       "rawSha256": "89324fb6a9058113ddc6c8be4d1b95a1b9ac1a52f697e8d95a3f027852364f4c",
-      "retrievedAt": "2026-06-08T22:22:05Z"
+      "retrievedAt": "2026-06-08T22:22:05Z",
+      "normalisedSha256": "1721c451dfd8f83bddf6af42fa6baaf7129e4899b54abbc40ef41f6cd19bc8b8"
     },
     {
       "id": "fireball-ireland",
@@ -96,7 +107,8 @@
       "file": "logos/fireball-ireland.jpg",
       "fetchedFormat": "jpg",
       "rawSha256": "46f6d94d8a73104d1c66ac5eb2f4b4a6c15da60ed69234203e97d648017ef2dc",
-      "retrievedAt": "2026-06-08T22:22:05Z"
+      "retrievedAt": "2026-06-08T22:22:05Z",
+      "normalisedSha256": "a012a5649380bc81662189090c0addd49aac002f4c4da84aab40e620c59812b9"
     },
     {
       "id": "howth-17",
@@ -104,7 +116,8 @@
       "file": "logos/howth-17.png",
       "fetchedFormat": "png",
       "rawSha256": "8954f55d8a23ad1d18fb3421fe2ae60baec15ddb2b8df9a61ae21c101cbf96ff",
-      "retrievedAt": "2026-06-06T22:44:45Z"
+      "retrievedAt": "2026-06-06T22:44:45Z",
+      "normalisedSha256": "4ce144d4b31210f2f188113d90753148e7123e80b798df516cbcf39ecf01b25b"
     },
     {
       "id": "melges-15",
@@ -112,7 +125,8 @@
       "file": "logos/melges-15.png",
       "fetchedFormat": "png",
       "rawSha256": "193c3612b88434412982952f48afa385e4cd23df637aa5b1a86af05d92987168",
-      "retrievedAt": "2026-06-06T22:44:45Z"
+      "retrievedAt": "2026-06-06T22:44:45Z",
+      "normalisedSha256": "3ce0a0f46b01011c61479b98779d9579c32a0ed03469bbc072888003909dfa55"
     },
     {
       "id": "aib",
@@ -120,7 +134,8 @@
       "file": "logos/aib.png",
       "fetchedFormat": "png",
       "rawSha256": "7897f8b49a4b526ec0a737b28ceeea4b088e8b5b282d87f186d932096959010c",
-      "retrievedAt": "2026-06-06T22:44:45Z"
+      "retrievedAt": "2026-06-06T22:44:45Z",
+      "normalisedSha256": "57568532146099e3a386e963f1740c46eb06be60ff3f638d436682c1596719a6"
     },
     {
       "id": "provident",
@@ -128,7 +143,8 @@
       "file": "logos/provident.png",
       "fetchedFormat": "png",
       "rawSha256": "90df7aac89b1195d128b203eceace9007ee73e2e365b910ac9f876dafaff1570",
-      "retrievedAt": "2026-06-06T22:44:45Z"
+      "retrievedAt": "2026-06-06T22:44:45Z",
+      "normalisedSha256": "32015d2a79ea7bbcd34c9e434d0ce869c12ad2d29ad822c0152ae2f1270f40c1"
     },
     {
       "id": "malahide-yc",
@@ -136,7 +152,8 @@
       "file": "logos/malahide-yc.png",
       "fetchedFormat": "png",
       "rawSha256": "22864e7e77eba11db9455814c4197495e139c61ac997efa889f6a6b7a9568959",
-      "retrievedAt": "2026-06-06T23:26:34Z"
+      "retrievedAt": "2026-06-06T23:26:34Z",
+      "normalisedSha256": "1fa798f8ae987d44d242f58023662c5f5f48687e77c03b6372e331671b3ee5a8"
     },
     {
       "id": "skerries-sc",
@@ -144,7 +161,8 @@
       "file": "logos/skerries-sc.png",
       "fetchedFormat": "png",
       "rawSha256": "ed248bdba54dbed33de8e609c386c69b3c53c2540cbb69a5c583f8503378cdd2",
-      "retrievedAt": "2026-06-07T11:37:58Z"
+      "retrievedAt": "2026-06-07T11:37:58Z",
+      "normalisedSha256": "83fed733ea87ee8d4c7eb702bb221047a9e2bcaf549a13459e253e3c9ff1c14b"
     },
     {
       "id": "sutton-dc",
@@ -152,7 +170,8 @@
       "file": "logos/sutton-dc.jpg",
       "fetchedFormat": "jpg",
       "rawSha256": "239de451f90ddf7f1f9f891c02cea976ca5648d0cefdd5311284064c0f29f8f9",
-      "retrievedAt": "2026-06-07T07:19:06Z"
+      "retrievedAt": "2026-06-07T07:19:06Z",
+      "normalisedSha256": "2a91fa3f56e1594ba5adbc42bb170df396811c49f62cfa03ee2931f24a255d62"
     },
     {
       "id": "riyc",
@@ -160,7 +179,8 @@
       "file": "logos/riyc.png",
       "fetchedFormat": "png",
       "rawSha256": "70168d53e5086387a7f229661bb59e72ed00a9b4540fd99f9f27d5aa52aabfba",
-      "retrievedAt": "2026-06-06T23:21:12Z"
+      "retrievedAt": "2026-06-06T23:21:12Z",
+      "normalisedSha256": "44e57fb4081add769f507a6863d2403eefc368893cf66a8c5e1b542edd44aca8"
     },
     {
       "id": "rsgyc",
@@ -168,7 +188,8 @@
       "file": "logos/rsgyc.png",
       "fetchedFormat": "png",
       "rawSha256": "96ef25028a9ece514e121d773cbcf5765d9fe3b9527a0b7d7f20588060b1ea98",
-      "retrievedAt": "2026-06-06T23:21:12Z"
+      "retrievedAt": "2026-06-06T23:21:12Z",
+      "normalisedSha256": "5840bc92e3818f192b39f7d977be9f9a058c8e855d36d3e6ef7d4b249df66719"
     },
     {
       "id": "national-yc",
@@ -176,7 +197,8 @@
       "file": "logos/national-yc.png",
       "fetchedFormat": "png",
       "rawSha256": "1446b5df01cf85942ce2f7506bdbe0809da7a8a4d67f030356e9ae7788dc26f1",
-      "retrievedAt": "2026-06-07T07:19:06Z"
+      "retrievedAt": "2026-06-07T07:19:06Z",
+      "normalisedSha256": "18df8c2f5cff5282cc24086e0270887da75dedda4001685bd4e43bb736d89b5d"
     },
     {
       "id": "royal-cork-yc",
@@ -184,7 +206,8 @@
       "file": "logos/royal-cork-yc.svg",
       "fetchedFormat": "svg",
       "rawSha256": "29f361b0baa6134559ff4035596170efcc3a84d34bea06101559c9fe2affaf43",
-      "retrievedAt": "2026-06-07T07:19:06Z"
+      "retrievedAt": "2026-06-07T07:19:06Z",
+      "normalisedSha256": "b753052da840a51bf2fbd8a4eccb37722cb88b64a28ce83d461462c6a32f5e21"
     },
     {
       "id": "lough-ree-yc",
@@ -192,7 +215,8 @@
       "file": "logos/lough-ree-yc.jpg",
       "fetchedFormat": "jpg",
       "rawSha256": "74dcfbaa0cd86f30f701edad8d577f140d41a46724a523340e9514df2b4bb700",
-      "retrievedAt": "2026-06-07T07:19:06Z"
+      "retrievedAt": "2026-06-07T07:19:06Z",
+      "normalisedSha256": "4addf38349067736eb6fa24b191a61a5b87cefa0924be407e7dbce686f32236b"
     },
     {
       "id": "lough-derg-yc",
@@ -200,7 +224,8 @@
       "file": "logos/lough-derg-yc.jpg",
       "fetchedFormat": "jpg",
       "rawSha256": "e052575d38c11af7be74343f3d37baafddb6b0a2c5ee65824c6029ba3ab20248",
-      "retrievedAt": "2026-06-06T23:21:12Z"
+      "retrievedAt": "2026-06-06T23:21:12Z",
+      "normalisedSha256": "ad87c5c14458b4ef3a6b98f894ac284149875889e2fa8e38391d64307c4ed1d2"
     },
     {
       "id": "waterford-harbour-sc",
@@ -208,7 +233,8 @@
       "file": "logos/waterford-harbour-sc.png",
       "fetchedFormat": "png",
       "rawSha256": "7aacaa14639441f381c2d06cd713767d2972632b0de95335e726b7a9b8acc883",
-      "retrievedAt": "2026-06-06T23:21:12Z"
+      "retrievedAt": "2026-06-06T23:21:12Z",
+      "normalisedSha256": "524756648e7ab945acd0fb29b59e0b18daa7912f8e3945c2c11501dd9d18e5dc"
     },
     {
       "id": "kinsale-yc",
@@ -216,7 +242,8 @@
       "file": "logos/kinsale-yc.svg",
       "fetchedFormat": "svg",
       "rawSha256": "ca32998a90477c16aa389af06b7e57b9f096905487bf7401c2fce42bb99d170e",
-      "retrievedAt": "2026-06-06T23:21:12Z"
+      "retrievedAt": "2026-06-06T23:21:12Z",
+      "normalisedSha256": "1fada17f887f4dc351b17e1241c0df9f49c1d47fa0859aa99133cc34aff4facb"
     },
     {
       "id": "ballyholme-yc",
@@ -224,7 +251,8 @@
       "file": "logos/ballyholme-yc.png",
       "fetchedFormat": "png",
       "rawSha256": "7535674982dae83942a48007eae78eea10da93d42309fa6736d996a75c79ff22",
-      "retrievedAt": "2026-06-06T23:26:34Z"
+      "retrievedAt": "2026-06-06T23:26:34Z",
+      "normalisedSha256": "cc4629bc5681ddf6b8f72b9a653ff38833da97806807358670340ae5321c78ca"
     },
     {
       "id": "east-antrim-bc",
@@ -232,7 +260,8 @@
       "file": "logos/east-antrim-bc.png",
       "fetchedFormat": "png",
       "rawSha256": "d7a0d21f3f62607e6749b1dfefa5abc47559a2201c3e15d0b15793703e5e5c3e",
-      "retrievedAt": "2026-10-30T13:24:13Z"
+      "retrievedAt": "2026-10-30T13:24:13Z",
+      "normalisedSha256": "3ca852bb4b0c6af73b082f50b1727f7d65f14b94029ac42a3e173f8e30043ac4"
     },
     {
       "id": "strangford-lough-yc",
@@ -240,7 +269,8 @@
       "file": "logos/strangford-lough-yc.png",
       "fetchedFormat": "png",
       "rawSha256": "0a6774f1480ad796538f277941b150bf08f05ff6b18d67f3bd5b1cdcbd8a5b12",
-      "retrievedAt": "2026-06-06T23:21:12Z"
+      "retrievedAt": "2026-06-06T23:21:12Z",
+      "normalisedSha256": "6e3f0b5ac66855f64c779b204f68e0b77dce5334bc272695f3178b8a3bc670cd"
     },
     {
       "id": "1720",
@@ -248,7 +278,8 @@
       "file": "logos/1720.webp",
       "fetchedFormat": "webp",
       "rawSha256": "b4ac3e33da49f6090e142b777ec0f5ebc0ec4d11d016da104ca2b8c63111401f",
-      "retrievedAt": "2026-06-07T07:21:46Z"
+      "retrievedAt": "2026-06-07T07:21:46Z",
+      "normalisedSha256": "40a875828bd5373ea49b499274d864427ec94c2fdb6b5017c78fa624ef08d83c"
     },
     {
       "id": "idra-14",
@@ -256,7 +287,8 @@
       "file": "logos/idra-14.jpg",
       "fetchedFormat": "jpg",
       "rawSha256": "6b1bee895b29fe4b120016431f1e1be80a829e772faa13193a855932e37416fe",
-      "retrievedAt": "2026-10-30T13:22:53Z"
+      "retrievedAt": "2026-10-30T13:22:53Z",
+      "normalisedSha256": "a7db90d8aa8272d7bd299388253c0096c9bcae8ab807c192a77ccaa636b6892f"
     },
     {
       "id": "mirror",
@@ -264,7 +296,8 @@
       "file": "logos/mirror.png",
       "fetchedFormat": "png",
       "rawSha256": "8286ffa95decc58772f4984aa41db6cefa3dafe3a8599eadbc83637dd347f449",
-      "retrievedAt": "2026-06-06T23:30:23Z"
+      "retrievedAt": "2026-06-06T23:30:23Z",
+      "normalisedSha256": "b67242dc66b57a71327fab60cd4a7dae641cc38cfc3e4e9bde090a7f455c8ec1"
     },
     {
       "id": "moth",
@@ -272,7 +305,8 @@
       "file": "logos/moth.png",
       "fetchedFormat": "png",
       "rawSha256": "456f043559423d77e30f969cb1e6be6f2c0d686e3688da0c0766bb7f6607fb59",
-      "retrievedAt": "2026-07-30T17:53:37Z"
+      "retrievedAt": "2026-07-30T17:53:37Z",
+      "normalisedSha256": "4ecfd91fcaede6453c2592c25a5ca77b9c76fd97dcb6c11469b10d67dce61735"
     },
     {
       "id": "29er",
@@ -280,7 +314,8 @@
       "file": "logos/29er.svg",
       "fetchedFormat": "svg",
       "rawSha256": "23396a44d303e9f7908fcb1fafbf6f2e4b0bfa5e5ff8f88d20ba3c920593677a",
-      "retrievedAt": "2026-07-30T17:09:33Z"
+      "retrievedAt": "2026-07-30T17:09:33Z",
+      "normalisedSha256": "1adcd0c437b3d856ab0e7591622f74a79b3ab41c32a7c1f75b1beaeed1ecae79"
     },
     {
       "id": "49er",
@@ -288,7 +323,8 @@
       "file": "logos/49er.png",
       "fetchedFormat": "png",
       "rawSha256": "7512845258765b79b2dd5287d128639893832a3193442a29125255463dfeba0b",
-      "retrievedAt": "2026-07-30T16:52:44Z"
+      "retrievedAt": "2026-07-30T16:52:44Z",
+      "normalisedSha256": "91faecaba37656494c3f7e31b23b3bf0fcc9c5efd43136bfcfe3eaa1eb60666b"
     },
     {
       "id": "icra",
@@ -296,7 +332,8 @@
       "file": "logos/icra.png",
       "fetchedFormat": "png",
       "rawSha256": "6b4f1b3f4e1d14bc2b4c3d41eb2b57c3fed143032fd247a7f2c3cac6f67734ab",
-      "retrievedAt": "2026-06-06T23:26:34Z"
+      "retrievedAt": "2026-06-06T23:26:34Z",
+      "normalisedSha256": "55c2b158613c5315f31a727994b4a4aa87785f33f7a8889adf7d4c4fa5b6d8c6"
     },
     {
       "id": "420",
@@ -304,7 +341,8 @@
       "file": "logos/420.svg",
       "fetchedFormat": "svg",
       "rawSha256": "8d4ae5088e71160e45f81fa6a56ea8a3592ac489e0f29d6d6e7970f71958203e",
-      "retrievedAt": "2026-06-06T23:21:12Z"
+      "retrievedAt": "2026-06-06T23:21:12Z",
+      "normalisedSha256": "9a728d9fd475cb9cfc77195ea5d3a19c686354ed75e44bbee3e48a8e3c68fc8c"
     },
     {
       "id": "etchells",
@@ -312,7 +350,8 @@
       "file": "logos/etchells.png",
       "fetchedFormat": "png",
       "rawSha256": "144179c09df8df92cc5d994502f4704ad1b7e277efee8467274e3e0bc86fde03",
-      "retrievedAt": "2026-06-06T23:30:23Z"
+      "retrievedAt": "2026-06-06T23:30:23Z",
+      "normalisedSha256": "55448e9b6b8eafae4eae6516fae92a8ca25df1ac4e2f5f20c691fb86bc4c978b"
     },
     {
       "id": "j80",
@@ -320,7 +359,8 @@
       "file": "logos/j80.jpg",
       "fetchedFormat": "jpg",
       "rawSha256": "71b14135e396f726f694440b2c8dc03afe55fab213777b74ae23088f7b720d8b",
-      "retrievedAt": "2026-10-30T13:26:47Z"
+      "retrievedAt": "2026-10-30T13:26:47Z",
+      "normalisedSha256": "ff8cff5db5670fb81d0783d4e342ebd5c43fe38253032c9e448e6dc26cc65213"
     },
     {
       "id": "j70",
@@ -328,7 +368,8 @@
       "file": "logos/j70.png",
       "fetchedFormat": "png",
       "rawSha256": "318362f2b782f386ba90146657cd4d6bfdef1abb9cbd8df53e0c8e871cfc447b",
-      "retrievedAt": "2026-06-07T07:26:13Z"
+      "retrievedAt": "2026-06-07T07:26:13Z",
+      "normalisedSha256": "f627cad2291bbb6fb6f217212ebf753bac5720ef26e906f5efd734bedd3dfc27"
     },
     {
       "id": "j109",
@@ -336,7 +377,8 @@
       "file": "logos/j109.gif",
       "fetchedFormat": "gif",
       "rawSha256": "772fb493bfb8751baad5ede6a7c3f2005a1592dfae0749e372266e74bd2c9b38",
-      "retrievedAt": "2026-06-07T07:21:46Z"
+      "retrievedAt": "2026-06-07T07:21:46Z",
+      "normalisedSha256": "e6f0e1fce8ad8d974223208d557ad46e33c045f83da6dc64760fdbef1b09703d"
     },
     {
       "id": "j24",
@@ -344,7 +386,8 @@
       "file": "logos/j24.gif",
       "fetchedFormat": "gif",
       "rawSha256": "500552ee8652ba0b8804de05afe519b5557f50a048bc95872999a9efdbadacaa",
-      "retrievedAt": "2026-06-06T23:30:23Z"
+      "retrievedAt": "2026-06-06T23:30:23Z",
+      "normalisedSha256": "af49d3df988fa5c48cc90abf53cfdb4b4ed13d0ed295fa658e2968969f308cb8"
     },
     {
       "id": "rs-feva",
@@ -352,7 +395,8 @@
       "file": "logos/rs-feva.jpg",
       "fetchedFormat": "jpg",
       "rawSha256": "9bb0030c263b68f597b1687460f70998f843837c4f60a042d1d51f054588e1b4",
-      "retrievedAt": "2026-06-07T07:26:13Z"
+      "retrievedAt": "2026-06-07T07:26:13Z",
+      "normalisedSha256": "e693a6fe315073005c03e419f0e6d4b4e2b9c2817b3de7b1aa119a6c46e1ba51"
     },
     {
       "id": "ruffian",
@@ -360,7 +404,8 @@
       "file": "logos/ruffian.webp",
       "fetchedFormat": "webp",
       "rawSha256": "f3dfcb4965de613b6bc149f3214f437307a31baa7937a63b54ecb076f4fbaa1d",
-      "retrievedAt": "2026-06-07T07:21:46Z"
+      "retrievedAt": "2026-06-07T07:21:46Z",
+      "normalisedSha256": "5e027358797bd1905257fbc6a3b983d808ca708bd6075e44eb3a3002cf494665"
     },
     {
       "id": "rs200",
@@ -368,7 +413,8 @@
       "file": "logos/rs200.png",
       "fetchedFormat": "png",
       "rawSha256": "897f41417df9be638d6c2cb60a13d7c6f10226e5109c9f67894d9af8e452fa2f",
-      "retrievedAt": "2026-06-07T07:21:46Z"
+      "retrievedAt": "2026-06-07T07:21:46Z",
+      "normalisedSha256": "e91dafc803404d00666092ad2292a674e7372d1d0cd593a722a23e8fcda64bd7"
     },
     {
       "id": "rs400",
@@ -376,7 +422,8 @@
       "file": "logos/rs400.png",
       "fetchedFormat": "png",
       "rawSha256": "4408de8b0d8e2d681039845ad060e5799f83470c000dc54d152fad07485c2211",
-      "retrievedAt": "2026-06-07T07:24:04Z"
+      "retrievedAt": "2026-06-07T07:24:04Z",
+      "normalisedSha256": "773769ccc32a2ab85f5b548e583913f06cce4a0fb5044ef697ad13d90b1001c0"
     },
     {
       "id": "squib",
@@ -384,7 +431,8 @@
       "file": "logos/squib.png",
       "fetchedFormat": "png",
       "rawSha256": "2cc6dd37ef46d020d55a15aeb271fe2eaeab776a44601d91971255b152a9db12",
-      "retrievedAt": "2026-06-06T23:26:34Z"
+      "retrievedAt": "2026-06-06T23:26:34Z",
+      "normalisedSha256": "b96cd50eb17951b85b8530f797cf58f2cddbfb491596dffbb7d6cc26c688b470"
     },
     {
       "id": "waszp",
@@ -392,7 +440,8 @@
       "file": "logos/waszp.png",
       "fetchedFormat": "png",
       "rawSha256": "0f8228a010d359d8af4bc136297bd274bb91825cedea89b66d0a4b76af66e8a0",
-      "retrievedAt": "2026-06-06T23:21:12Z"
+      "retrievedAt": "2026-06-06T23:21:12Z",
+      "normalisedSha256": "b7a7a341a98345bb3b1bdae4e70572b05337d7e782700091040a5d2acab944c8"
     },
     {
       "id": "mermaid",
@@ -400,7 +449,8 @@
       "file": "logos/mermaid.png",
       "fetchedFormat": "png",
       "rawSha256": "04dafaf769e3ddc58d72c37c3fb62998987b53e6f8852f84907e471f12d9bbea",
-      "retrievedAt": "2026-10-30T13:21:48Z"
+      "retrievedAt": "2026-10-30T13:21:48Z",
+      "normalisedSha256": "696a740a19ba0fdff50e77e9231285876c11bbd9c74d37480174daeb51f6d4f9"
     },
     {
       "id": "water-wags",
@@ -408,7 +458,8 @@
       "file": "logos/water-wags.png",
       "fetchedFormat": "png",
       "rawSha256": "c074049d91b4243c94fac2a220592969f0f8f4f337d380a82e1ba962aa6de453",
-      "retrievedAt": "2026-07-30T17:39:51Z"
+      "retrievedAt": "2026-07-30T17:39:51Z",
+      "normalisedSha256": "e250015c637d77599636f0a0bc804ccd9232cea2786dc8ae0c5df768fb84abd1"
     },
     {
       "id": "topper",
@@ -416,7 +467,8 @@
       "file": "logos/topper.svg",
       "fetchedFormat": "svg",
       "rawSha256": "2106c01e0e87557f677b8d20f00055f0f113369a566f72698a99d335f69e8a56",
-      "retrievedAt": "2026-06-17T21:57:48Z"
+      "retrievedAt": "2026-06-17T21:57:48Z",
+      "normalisedSha256": "2efbb50509bfa17a20438af2348d46ec1b18448d545c80f29e0be2fcc6278368"
     },
     {
       "id": "topper-gbr",
@@ -424,7 +476,8 @@
       "file": "logos/topper-gbr.jpg",
       "fetchedFormat": "jpg",
       "rawSha256": "814131f6814dabfde3eb10d0afc85a9fd2104f7438e1cf823b65e57315ec4c37",
-      "retrievedAt": "2026-06-17T21:57:48Z"
+      "retrievedAt": "2026-06-17T21:57:48Z",
+      "normalisedSha256": "8e943b83de74aba949ea027acb49b655f4b84143b5e3aa4d5f76e0c70b4114e7"
     },
     {
       "id": "topper-ireland",
@@ -432,7 +485,8 @@
       "file": "logos/topper-ireland.png",
       "fetchedFormat": "png",
       "rawSha256": "282488640d28a53b0bb2840462997d2a1855ee09de48dcc584a606f468ed2723",
-      "retrievedAt": "2026-06-17T21:57:48Z"
+      "retrievedAt": "2026-06-17T21:57:48Z",
+      "normalisedSha256": "a314d2cc84c03641c13331c49c350d56e1237ae06c1d25eeb927e62de803bc47"
     },
     {
       "id": "sigma-33",
@@ -440,7 +494,8 @@
       "file": "logos/sigma-33.png",
       "fetchedFormat": "png",
       "rawSha256": "59ce99d9a908e733a9ac71b068cce184febfb4c5158ca6deacc39a2c6d046d02",
-      "retrievedAt": "2026-10-30T13:20:13Z"
+      "retrievedAt": "2026-10-30T13:20:13Z",
+      "normalisedSha256": "3d723d025d106247afcbd30bb79a84674ea3ece3c32ec77cd253ed329608605f"
     },
     {
       "id": "sb20",
@@ -448,7 +503,8 @@
       "file": "logos/sb20.png",
       "fetchedFormat": "png",
       "rawSha256": "b4cf33ccbc60180f21587753c7a8de6d8a56cb7587f53eda68174031cc623e9a",
-      "retrievedAt": "2026-07-30T16:36:27Z"
+      "retrievedAt": "2026-07-30T16:36:27Z",
+      "normalisedSha256": "8a968a49d1b36a546e18b58fa068ea5d48722ce4d7c1d0cfcbf9ec86c7818ceb"
     },
     {
       "id": "shannon-one-design",
@@ -456,7 +512,8 @@
       "file": "logos/shannon-one-design.png",
       "fetchedFormat": "png",
       "rawSha256": "c8dc90630382256d408883e3589e6771f295d87530be5e1e9dd462d9ba372014",
-      "retrievedAt": "2026-06-07T07:24:04Z"
+      "retrievedAt": "2026-06-07T07:24:04Z",
+      "normalisedSha256": "4672c42a3b3171cddb24bae68ff54515a92f01afb3a46ced8536031058db3859"
     },
     {
       "id": "isora",
@@ -464,7 +521,8 @@
       "file": "logos/isora.jpg",
       "fetchedFormat": "jpg",
       "rawSha256": "15a6c049809cb2584efcd08814a58fd880cc25790a71cccf90e044037ba38c7d",
-      "retrievedAt": "2026-06-06T23:21:12Z"
+      "retrievedAt": "2026-06-06T23:21:12Z",
+      "normalisedSha256": "ea6b46b49f1993fcff117fe52014f157a590a0c1b2b9d240de31e9d436d69f06"
     },
     {
       "id": "wiora",
@@ -472,7 +530,8 @@
       "file": "logos/wiora.webp",
       "fetchedFormat": "webp",
       "rawSha256": "1e977f936fc5628b9b31850fb9cd01e77a92ee45f1cab9755802489b91dc77d3",
-      "retrievedAt": "2026-10-30T13:36:41Z"
+      "retrievedAt": "2026-10-30T13:36:41Z",
+      "normalisedSha256": "594761594a10bb8bcb4c905e79640bf114571025834570062256b49768e98e76"
     },
     {
       "id": "monday",
@@ -480,7 +539,8 @@
       "file": "logos/monday.svg",
       "fetchedFormat": "svg",
       "rawSha256": "833a4dc2dfc549df4ce08698842309051227d800c62a08fc78a2dd5213e82894",
-      "retrievedAt": "2026-06-06T23:21:12Z"
+      "retrievedAt": "2026-06-06T23:21:12Z",
+      "normalisedSha256": "20db06bfd50b782baa96074517dd1d7194ad8330cb974697d4f51680b788582d"
     },
     {
       "id": "fingal-county-council",
@@ -488,7 +548,8 @@
       "file": "logos/fingal-county-council.png",
       "fetchedFormat": "png",
       "rawSha256": "c66148d719fb87b79a1f4ef295e6d15b6d089280d6eaae7f86f1e43dc4fdc770",
-      "retrievedAt": "2026-06-07T07:26:13Z"
+      "retrievedAt": "2026-06-07T07:26:13Z",
+      "normalisedSha256": "7ac19201e675f8c316b7f3579c1712c849d5576b5334dc4684751f371d1c8048"
     },
     {
       "id": "rbc",
@@ -496,7 +557,8 @@
       "file": "logos/rbc.svg",
       "fetchedFormat": "svg",
       "rawSha256": "7dcc0b7d997d665d345b130e72f6f2f329a9b4856d1d407b0615bc76cd060767",
-      "retrievedAt": "2026-07-18T15:08:01Z"
+      "retrievedAt": "2026-07-18T15:08:01Z",
+      "normalisedSha256": "9931d9d0c74cdd2b6a217dacce378971474507dabbdff549e93e374108cb470f"
     },
     {
       "id": "rbc-brewin-dolphin",
@@ -504,7 +566,8 @@
       "file": "logos/rbc-brewin-dolphin.png",
       "fetchedFormat": "png",
       "rawSha256": "ede72954272e4e32c2a6208816e2b187f5d1e8c45f7e38f4ee4988977cff5f6c",
-      "retrievedAt": "2026-07-18T15:08:01Z"
+      "retrievedAt": "2026-07-18T15:08:01Z",
+      "normalisedSha256": "bff7356a5d26f5447a8604fd7c07155e8fd95bbfe0a3a8b8e144c72626051e0b"
     },
     {
       "id": "rbc-wealth-management",
@@ -512,7 +575,8 @@
       "file": "logos/rbc-wealth-management.svg",
       "fetchedFormat": "svg",
       "rawSha256": "ef8848a044a13bde17a1e779f7c590846d113e09def09c8442698f053e7ce799",
-      "retrievedAt": "2026-07-18T15:08:01Z"
+      "retrievedAt": "2026-07-18T15:08:01Z",
+      "normalisedSha256": "c66639a7eadbc197cc79e2a0727f2526ef289cf136358a89d76817ea3d5a9852"
     },
     {
       "id": "gibneys-of-malahide",
@@ -520,7 +584,8 @@
       "file": "logos/gibneys-of-malahide.png",
       "fetchedFormat": "png",
       "rawSha256": "90608b8b119d52ce77b984c8070fa9a043b2a6fa6754a323cf37d6f02d16c08a",
-      "retrievedAt": "2026-08-16T08:44:01Z"
+      "retrievedAt": "2026-08-16T08:44:01Z",
+      "normalisedSha256": "5a46294847795098869a4684949253efc3de22b4c8a12b391fcbddeb9af11712"
     },
     {
       "id": "dlregatta",
@@ -528,7 +593,8 @@
       "file": "logos/dlregatta.png",
       "fetchedFormat": "png",
       "rawSha256": "af5e67b40a2707375b30fffd71472083ba564facc0b070a338863a35b4c29a09",
-      "retrievedAt": "2026-06-07T07:26:13Z"
+      "retrievedAt": "2026-06-07T07:26:13Z",
+      "normalisedSha256": "d9c8661ac22e0d8a2e207be3d629aba680e5678093535df67a52e42e7df43a88"
     },
     {
       "id": "cork-week",
@@ -536,7 +602,8 @@
       "file": "logos/cork-week.png",
       "fetchedFormat": "png",
       "rawSha256": "175a2fac1d8c8834438ecb4d5fdc253b1bddaa99767b06f908a7e4e5d49eed19",
-      "retrievedAt": "2026-06-06T23:37:38Z"
+      "retrievedAt": "2026-06-06T23:37:38Z",
+      "normalisedSha256": "7181ae7542f2a9014fb3287ca8cfea7e3ab6ce1724d28d269c0deb8082a4ce91"
     },
     {
       "id": "sovereigns-cup",
@@ -544,7 +611,8 @@
       "file": "logos/sovereigns-cup.png",
       "fetchedFormat": "png",
       "rawSha256": "262fdfbd5021d2659bab9a10c77b06cf47aa53224f54f220ce0cd9831b6ed835",
-      "retrievedAt": "2026-06-07T07:29:17Z"
+      "retrievedAt": "2026-06-07T07:29:17Z",
+      "normalisedSha256": "ccbd0d40056956982e15419926d7a84cca864370b8399b2352bfb8435d1229d5"
     },
     {
       "id": "round-ireland",
@@ -552,7 +620,8 @@
       "file": "logos/round-ireland.png",
       "fetchedFormat": "png",
       "rawSha256": "483182c16eae59953f85689190d26c66f8257f616e8fe3ddea3fe5c3e82bcf77",
-      "retrievedAt": "2026-06-06T23:37:38Z"
+      "retrievedAt": "2026-06-06T23:37:38Z",
+      "normalisedSha256": "3c1aa7191aaed2fff3957ea5b01f27607c4fd4a61b8caa0dee727e72c1352250"
     },
     {
       "id": "wave-regatta",
@@ -560,7 +629,8 @@
       "file": "logos/wave-regatta.jpg",
       "fetchedFormat": "jpg",
       "rawSha256": "ae59ae2b7c01d065b004480c15e04792f94c4483fe39b9305a275299bc06a6f1",
-      "retrievedAt": "2026-06-06T23:37:38Z"
+      "retrievedAt": "2026-06-06T23:37:38Z",
+      "normalisedSha256": "e96d0e04a6fbaca0db2bceb0b142c3ee3f39bc59d13721421ab0bf8765ff437b"
     },
     {
       "id": "ilca-worlds-2026",
@@ -568,7 +638,8 @@
       "file": "logos/ilca-worlds-2026.png",
       "fetchedFormat": "png",
       "rawSha256": "68f963257a0168793c9c61a88905050a0862a4cdd540d4292df9e80ee2aeb88d",
-      "retrievedAt": "2026-08-10T09:31:35Z"
+      "retrievedAt": "2026-08-10T09:31:35Z",
+      "normalisedSha256": "7424391d91c86b09a5d186010a0fee05beb00176b8dca701ff0d33bfab4b37a5"
     },
     {
       "id": "iodai-nats-2026",
@@ -576,7 +647,8 @@
       "file": "logos/iodai-nats-2026.png",
       "fetchedFormat": "png",
       "rawSha256": "9fdb7fc8a46d1597811df623a3eba787197b1fd1ce3663ca030fc01fc6e38595",
-      "retrievedAt": "2026-08-16T10:03:19Z"
+      "retrievedAt": "2026-08-16T10:03:19Z",
+      "normalisedSha256": "984e20346ef0274d0693ada99573015534273100819e60d027f62fa6f773c23d"
     },
     {
       "id": "galway-bay-sc",
@@ -584,7 +656,8 @@
       "file": "logos/galway-bay-sc.jpg",
       "fetchedFormat": "jpg",
       "rawSha256": "a3e17489d42e3d687df906eff6ce32127c627c9657c98654f92bc8a49a29217e",
-      "retrievedAt": "2026-06-06T23:37:38Z"
+      "retrievedAt": "2026-06-06T23:37:38Z",
+      "normalisedSha256": "6228f8e5d17662045163ed2076062232b3c51198661bbda3c6bcd419c14e8bb7"
     },
     {
       "id": "baltimore-sc",
@@ -592,7 +665,8 @@
       "file": "logos/baltimore-sc.png",
       "fetchedFormat": "png",
       "rawSha256": "dbc7115e348984ce7312fe12f832eee5cfa39544fcd9c4d16f112b03c8fc6279",
-      "retrievedAt": "2026-06-06T23:37:38Z"
+      "retrievedAt": "2026-06-06T23:37:38Z",
+      "normalisedSha256": "0e1df6f8d2a76d2426d332ece45279419fb2015fb14cde892741689489051371"
     },
     {
       "id": "killaloe-sc",
@@ -600,7 +674,8 @@
       "file": "logos/killaloe-sc.png",
       "fetchedFormat": "png",
       "rawSha256": "13a4bc5c5084f9f00d1ec246e358d9f52288e3660d7d4e60405aaa1017902558",
-      "retrievedAt": "2026-07-29T20:14:20Z"
+      "retrievedAt": "2026-07-29T20:14:20Z",
+      "normalisedSha256": "dc3bf10c6af6de7687ae48ca2b66c2cef3d96d6935c3e113993767a86cf5ba9b"
     },
     {
       "id": "greystones-sc",
@@ -608,7 +683,8 @@
       "file": "logos/greystones-sc.png",
       "fetchedFormat": "png",
       "rawSha256": "bcc9e21bc616333a38cc27afad59f93d787eac46ec3f33aecc2e5bb66edf20f5",
-      "retrievedAt": "2026-07-29T21:37:01Z"
+      "retrievedAt": "2026-07-29T21:37:01Z",
+      "normalisedSha256": "cc1cbb813b1b4725ea63ffd987089f809a3461da54d7cb3881808a6221ff78d4"
     },
     {
       "id": "foynes-yc",
@@ -616,7 +692,8 @@
       "file": "logos/foynes-yc.png",
       "fetchedFormat": "png",
       "rawSha256": "9090f01a1a10ec227b97c20adc005307425e2b291441a6f945e29c168ea74de5",
-      "retrievedAt": "2026-07-30T07:34:24Z"
+      "retrievedAt": "2026-07-30T07:34:24Z",
+      "normalisedSha256": "b3a5d84cfc36b0291b0b99f8cc62a04496912943264ca3e8ccafcefa5be822aa"
     },
     {
       "id": "whbtc",
@@ -624,7 +701,8 @@
       "file": "logos/whbtc.webp",
       "fetchedFormat": "webp",
       "rawSha256": "3f94d7e7bc6c12a48fa10e4646c0db4544b08748e004e8196a0e989f37903449",
-      "retrievedAt": "2026-07-30T09:17:42Z"
+      "retrievedAt": "2026-07-30T09:17:42Z",
+      "normalisedSha256": "44679aacf7de861fba863cc21e443f54af9bcf3552235c8b67fb66d4881c662a"
     },
     {
       "id": "glandore-hyc",
@@ -632,7 +710,8 @@
       "file": "logos/glandore-hyc.png",
       "fetchedFormat": "png",
       "rawSha256": "d440c0fc957249b4f2f20252938f5350bd99490b6c80af2b3828afc664b69fd1",
-      "retrievedAt": "2026-07-30T09:30:03Z"
+      "retrievedAt": "2026-07-30T09:30:03Z",
+      "normalisedSha256": "967bd9218b72b3280ba10308d6a69eff615b88be97b76534b52e42765520afd5"
     },
     {
       "id": "schull-harbour-sc",
@@ -640,7 +719,8 @@
       "file": "logos/schull-harbour-sc.png",
       "fetchedFormat": "png",
       "rawSha256": "d1b0d67a3aee3ae854bec1829e9fbfb6a8fb36d2c49686f37ea59dece67b0c95",
-      "retrievedAt": "2026-07-30T16:16:18Z"
+      "retrievedAt": "2026-07-30T16:16:18Z",
+      "normalisedSha256": "2ecb616de29683a3660e2b21532b7d6bdc73d0067f382014224b6498146d3b69"
     },
     {
       "id": "courtown-sc",
@@ -648,7 +728,8 @@
       "file": "logos/courtown-sc.png",
       "fetchedFormat": "png",
       "rawSha256": "ef98a90b7b44e8c1857e8619ee5d5a0658592bb1dc275535823929fa7071ddee",
-      "retrievedAt": "2026-07-30T10:05:56Z"
+      "retrievedAt": "2026-07-30T10:05:56Z",
+      "normalisedSha256": "02283517aac2e78dee239d2dd16e2c321d13ddcc1f118fafabe159e345338939"
     },
     {
       "id": "sligo-yc",
@@ -656,7 +737,8 @@
       "file": "logos/sligo-yc.png",
       "fetchedFormat": "png",
       "rawSha256": "9a9c76a63888be7ee04640b797dc2ed353d93f2e0fde788d3e33c48c454a25aa",
-      "retrievedAt": "2026-07-30T10:25:19Z"
+      "retrievedAt": "2026-07-30T10:25:19Z",
+      "normalisedSha256": "2c19f013529efb2c3b2853af5c5521e0a4f9c5dc882b997fd253dbbd5e1eb89e"
     },
     {
       "id": "lough-erne-yc",
@@ -664,7 +746,8 @@
       "file": "logos/lough-erne-yc.png",
       "fetchedFormat": "png",
       "rawSha256": "43da1dc6ddd7dcee39153de97248171d04d679b6ae571bb7976a5eea2b6c4655",
-      "retrievedAt": "2026-07-30T10:51:36Z"
+      "retrievedAt": "2026-07-30T10:51:36Z",
+      "normalisedSha256": "3faefe614d598b75b5da80770cbb386a01ff98aad0b6e506dbba229ddf17c260"
     },
     {
       "id": "mullingar-sc",
@@ -672,7 +755,8 @@
       "file": "logos/mullingar-sc.jpg",
       "fetchedFormat": "jpg",
       "rawSha256": "5fca7bb2fc114aff1897a73cafcfd7d042cc6a2d2bfc275e71527d4e26f4b255",
-      "retrievedAt": "2026-07-30T11:05:59Z"
+      "retrievedAt": "2026-07-30T11:05:59Z",
+      "normalisedSha256": "741cca7e56b0fd0668b4f0d5b96737bb324dafdd163458319188eb97b055713c"
     },
     {
       "id": "wicklow-sc",
@@ -680,7 +764,8 @@
       "file": "logos/wicklow-sc.png",
       "fetchedFormat": "png",
       "rawSha256": "6a1c202c53c5ac5c5befd9d3c936cb1a4162681978a4821b56a4fda358a63c2a",
-      "retrievedAt": "2026-07-30T11:17:38Z"
+      "retrievedAt": "2026-07-30T11:17:38Z",
+      "normalisedSha256": "63e6fbd0b6c8554141b5c339519a5c9ac16642578aa6f5d6c6963157fa4a33ad"
     },
     {
       "id": "blessington-sc",
@@ -688,7 +773,8 @@
       "file": "logos/blessington-sc.png",
       "fetchedFormat": "png",
       "rawSha256": "bd66999a0bf4a3069f652c8b769d9fb7fe689fa72162c836366e2a085b12517f",
-      "retrievedAt": "2026-07-30T11:34:48Z"
+      "retrievedAt": "2026-07-30T11:34:48Z",
+      "normalisedSha256": "463b2684801a4ddc7c79458d79022de101dacc1f5ca3c4a2fa48013ccf5439b6"
     },
     {
       "id": "bray-sc",
@@ -696,7 +782,8 @@
       "file": "logos/bray-sc.png",
       "fetchedFormat": "png",
       "rawSha256": "0136bc52f2dcf535832d69d7dce1c725d7f1a770b15d93709864192c501398ec",
-      "retrievedAt": "2026-10-13T17:46:45Z"
+      "retrievedAt": "2026-10-13T17:46:45Z",
+      "normalisedSha256": "ebba2193d7b0e77b4ccdd1696faca555f443156a4d0f82dffaafb2aa867e3ace"
     },
     {
       "id": "mayo-sc",
@@ -704,7 +791,8 @@
       "file": "logos/mayo-sc.png",
       "fetchedFormat": "png",
       "rawSha256": "a9f055221639dfc088001c96bc1c072c27e7085ae32fcc24aab1e309de7f667e",
-      "retrievedAt": "2026-10-30T13:03:59Z"
+      "retrievedAt": "2026-10-30T13:03:59Z",
+      "normalisedSha256": "ff7f59f83bb0192bd04012d3cdc53447877571335efb3588cf90fe78c9c71e22"
     },
     {
       "id": "garrykennedy-sc",
@@ -712,7 +800,8 @@
       "file": "logos/garrykennedy-sc.png",
       "fetchedFormat": "png",
       "rawSha256": "2840d3c2148a2e8526681ba2ac987415899eb483128e857aa25884dbb469fbd9",
-      "retrievedAt": "2026-11-17T12:32:34Z"
+      "retrievedAt": "2026-11-17T12:32:34Z",
+      "normalisedSha256": "06064c29cd544f1fd7e54efdfcf96dd23b33de584538080bd25e27c33825f41b"
     },
     {
       "id": "rooster",
@@ -720,7 +809,8 @@
       "file": "logos/rooster.png",
       "fetchedFormat": "png",
       "rawSha256": "d65ac26a0093eb437d73fc2f8bc068c64d0bb8cf534e12af3a588372ab830eb2",
-      "retrievedAt": "2026-10-30T13:45:35Z"
+      "retrievedAt": "2026-10-30T13:45:35Z",
+      "normalisedSha256": "9c8cf6961fdc6a140543092df357022ad3a5ceebb6cc07638016236d5e91fba0"
     },
     {
       "id": "gill",
@@ -760,7 +850,8 @@
       "file": "logos/helly-hansen.png",
       "fetchedFormat": "png",
       "rawSha256": "11b50e6fd94df8b50d3e7c3f46f5018589331bc3e2d59de2f06cac12a1f437a1",
-      "retrievedAt": "2026-10-30T13:46:10Z"
+      "retrievedAt": "2026-10-30T13:46:10Z",
+      "normalisedSha256": "9c4115c56c12d0ed174f0172b125d13bddfb51d505cdd30d54a424e8ebac52ee"
     },
     {
       "id": "ch-marine",
@@ -768,7 +859,8 @@
       "file": "logos/ch-marine.png",
       "fetchedFormat": "png",
       "rawSha256": "1928125c1c5fea37d8b5c9044490503ed20719ba83b4f1e4ed561074eac7e8ae",
-      "retrievedAt": "2026-10-30T13:46:17Z"
+      "retrievedAt": "2026-10-30T13:46:17Z",
+      "normalisedSha256": "1d7edb14dcc18a5152b812e29b68f885165a8df7b20679947a831565beebcf6b"
     },
     {
       "id": "viking-marine",
@@ -776,7 +868,8 @@
       "file": "logos/viking-marine.png",
       "fetchedFormat": "png",
       "rawSha256": "3cd73b24d80bcc08f5437f02021803a53191f98580a405c5f844d4b415e5cd3e",
-      "retrievedAt": "2026-10-30T13:46:25Z"
+      "retrievedAt": "2026-10-30T13:46:25Z",
+      "normalisedSha256": "fdc6ddc5fb81371e924f54510d52675d1f71bacd42d2bd7dc061720b8aa11a9a"
     },
     {
       "id": "dubarry",
@@ -800,7 +893,8 @@
       "file": "logos/fastnet-marine-oec.png",
       "fetchedFormat": "png",
       "rawSha256": "095ebc60e76d46a80053a7a617d5060978c94c5eda5ab7f9fc8b6117ef0d5007",
-      "retrievedAt": "2026-09-13T18:28:15Z"
+      "retrievedAt": "2026-09-13T18:28:15Z",
+      "normalisedSha256": "a85bfbbf6336d5c99cb7449fe5f0734cfa605679cbdb67da5380fe8990fc8592"
     }
   ],
   "unresolved": [

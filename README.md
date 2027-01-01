@@ -117,6 +117,11 @@ uv run python scripts/03_manifest.py    # build data/manifest.json with post-nor
 uv run python scripts/04_validate.py    # shape, formats, denylist, attribution, exclusions
 ```
 
+Fetching and normalising only rewrite the logos whose upstream file has changed.
+After changing `02_normalise.py`, `svgo.config.mjs` or the pinned Pillow or SVGO,
+run `01_fetch.py --force` to make every file again, and commit the result with
+the change.
+
 `scripts/05_scout.py` is an optional research aid: for entries without an
 `assetUrl` it proposes candidate logos (homepage og:image/icons, Wikimedia,
 explicit `candidateUrls`) into `.scout/` for review — it never edits the registry.

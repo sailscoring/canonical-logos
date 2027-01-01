@@ -4,9 +4,13 @@ An entry's `assetUrl` points at the official file — an
 http(s) URL (brand portal / press kit / Wikimedia) or a repo-relative path for
 an asset an owner sent us directly and we dropped under sources/. Entries on the
 denylist are skipped; entries without an assetUrl (not yet sourced) are recorded
-as unresolved rather than failing the run. Resumable: a re-run skips a file
-whose local copy already matches, preserving its original retrievedAt so the
-rebuild diff stays stable.
+as unresolved rather than failing the run.
+
+Every asset is downloaded on every run, but logos/ is only touched for one whose
+bytes differ from the last run's. For the rest the normalised files already there
+are kept, so that a rebuild's diff holds the logos that changed upstream and not
+every logo re-encoded. `--force` writes them all, for when 02_normalise.py or the
+tools it uses have changed and every file should be made again.
 
 Outputs:
   logos/<id>.<ext>        — downloaded raw asset
@@ -15,6 +19,7 @@ Outputs:
 
 from __future__ import annotations
 
+import argparse
 import gzip
 import hashlib
 import json
@@ -24,7 +29,15 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 import requests
-from _registry import LOGOS_DIR, PROVENANCE_PATH, REPO_ROOT, check_registry, load_registry
+from _registry import (
+    LOGOS_DIR,
+    PROVENANCE_PATH,
+    REPO_ROOT,
+    check_registry,
+    load_registry,
+    normalised_files,
+    sha256_file,
+)
 
 # Wikimedia (and some brand CDNs) reject the default requests UA with a 403.
 USER_AGENT = "canonical-logos/0 (+https://github.com/sailscoring/canonical-logos; mark@hyc.ie)"
@@ -70,15 +83,33 @@ def _load(asset_url: str) -> tuple[bytes, str | None]:
     return local.read_bytes(), None
 
 
-def _prior_retrieved_at() -> dict[str, tuple[str, str]]:
-    """Map id -> (rawSha256, retrievedAt) from a previous run, for resumability."""
+def _prior_assets() -> dict[str, dict]:
+    """Map id -> provenance record from the previous run."""
     if not PROVENANCE_PATH.is_file():
         return {}
     prior = json.loads(PROVENANCE_PATH.read_text(encoding="utf-8"))
-    return {a["id"]: (a["rawSha256"], a["retrievedAt"]) for a in prior.get("assets", [])}
+    return {a["id"]: a for a in prior.get("assets", [])}
+
+
+def _is_current(prior: dict | None, sha: str) -> bool:
+    """Whether the normalised files on disk were made from these raw bytes.
+
+    The raw hash alone does not say so: a run that stopped between fetching and
+    normalising leaves raw bytes in logos/ beside a raw hash that matches.
+    """
+    if prior is None or prior["rawSha256"] != sha or "normalisedSha256" not in prior:
+        return False
+    files = normalised_files(prior)
+    return all(f.is_file() for f in files) and sha256_file(files[0]) == prior["normalisedSha256"]
 
 
 def main() -> int:
+    parser = argparse.ArgumentParser(description="Download the assets in registry.yaml.")
+    parser.add_argument(
+        "--force", action="store_true", help="write every asset, changed or not"
+    )
+    args = parser.parse_args()
+
     registry = load_registry()
     problems = check_registry(registry)
     if problems:
@@ -90,10 +121,11 @@ def main() -> int:
     LOGOS_DIR.mkdir(parents=True, exist_ok=True)
     PROVENANCE_PATH.parent.mkdir(parents=True, exist_ok=True)
     denylist = {str(x) for x in registry["denylist"]}
-    prior = _prior_retrieved_at()
+    prior_assets = _prior_assets()
 
     assets: list[dict] = []
     unresolved: list[dict] = []
+    unchanged = 0
 
     for entry in registry["logos"]:
         eid = entry["id"]
@@ -123,25 +155,24 @@ def main() -> int:
 
         sha = _sha256(data)
         dest = LOGOS_DIR / f"{eid}.{ext}"
-        if dest.is_file() and _sha256(dest.read_bytes()) == sha:
-            action = "unchanged"
+        prior = prior_assets.get(eid)
+        asset = {
+            "id": eid,
+            "assetUrl": asset_url,
+            "file": str(dest.relative_to(REPO_ROOT)),
+            "fetchedFormat": ext,
+            "rawSha256": sha,
+            # Preserve the original timestamp when the bytes are unchanged.
+            "retrievedAt": prior["retrievedAt"] if prior and prior["rawSha256"] == sha else _now(),
+        }
+        if not args.force and _is_current(prior, sha) and prior["fetchedFormat"] == ext:
+            # Carrying the hash over is what tells 02_normalise.py to leave it alone.
+            asset["normalisedSha256"] = prior["normalisedSha256"]
+            unchanged += 1
         else:
             dest.write_bytes(data)
-            action = "fetched"
-
-        # Preserve the original timestamp when the bytes are unchanged.
-        retrieved_at = prior[eid][1] if prior.get(eid, (None,))[0] == sha else _now()
-        print(f"  {action}: {eid} -> {dest.relative_to(REPO_ROOT)} ({len(data)} B)")
-        assets.append(
-            {
-                "id": eid,
-                "assetUrl": asset_url,
-                "file": str(dest.relative_to(REPO_ROOT)),
-                "fetchedFormat": ext,
-                "rawSha256": sha,
-                "retrievedAt": retrieved_at,
-            }
-        )
+            print(f"  fetched: {eid} -> {dest.relative_to(REPO_ROOT)} ({len(data)} B)")
+        assets.append(asset)
 
     PROVENANCE_PATH.write_text(
         json.dumps(
@@ -158,7 +189,7 @@ def main() -> int:
         encoding="utf-8",
     )
     print(
-        f"fetched {len(assets)}, unresolved {len(unresolved)} "
+        f"fetched {len(assets) - unchanged}, unchanged {unchanged}, unresolved {len(unresolved)} "
         f"-> {PROVENANCE_PATH.relative_to(REPO_ROOT)}"
     )
     return 0

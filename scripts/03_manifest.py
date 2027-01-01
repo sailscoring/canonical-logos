@@ -15,7 +15,6 @@ Run after 01_fetch.py and 02_normalise.py.
 
 from __future__ import annotations
 
-import hashlib
 import html
 import json
 import sys
@@ -30,6 +29,7 @@ from _registry import (
     REPO_ROOT,
     UNRESOLVED_PATH,
     load_registry,
+    sha256_file,
 )
 
 # Preference order when several files exist for one id (vector beats raster).
@@ -60,10 +60,6 @@ CLASS_ORDER = [
 
 def _now() -> str:
     return datetime.now(UTC).strftime("%Y-%m-%dT%H:%M:%SZ")
-
-
-def _sha256_file(path: Path) -> str:
-    return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
 def _primary_file(eid: str) -> Path | None:
@@ -237,7 +233,7 @@ def main() -> int:
             "displayName": entry["displayName"],
             "file": _rel(primary),
             "format": fmt,
-            "sha256": _sha256_file(primary),
+            "sha256": sha256_file(primary),
             "variants": [
                 {
                     "file": _rel(primary),

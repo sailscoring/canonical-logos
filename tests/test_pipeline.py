@@ -9,6 +9,7 @@ not-yet-sourced entries land in unresolved.json).
 
 from __future__ import annotations
 
+import hashlib
 import json
 import shutil
 import subprocess
@@ -63,11 +64,11 @@ SAMPLE_SVG = (
 )
 
 
-def _run(script: str, repo: Path) -> subprocess.CompletedProcess:
+def _run(script: str, repo: Path, *args: str) -> subprocess.CompletedProcess:
     # Run the COPIED script so REPO_ROOT (parent of scripts/) resolves to `repo`,
     # not the real repository this test lives in.
     return subprocess.run(
-        [sys.executable, str(repo / "scripts" / script)],
+        [sys.executable, str(repo / "scripts" / script), *args],
         cwd=repo,
         capture_output=True,
         text=True,
@@ -170,3 +171,68 @@ def test_pipeline_end_to_end(tmp_path: Path):
     reasons = {e["id"]: e["reason"] for e in unresolved["entries"]}
     assert reasons["blocked"] == "denylisted"
     assert "not yet sourced" in reasons["not-sourced"]
+
+
+def _pipeline(repo: Path, *fetch_args: str) -> None:
+    for script, args in (("01_fetch.py", fetch_args), ("02_normalise.py", ()),
+                         ("03_manifest.py", ()), ("04_validate.py", ())):
+        proc = _run(script, repo, *args)
+        assert proc.returncode == 0, f"{script} failed:\n{proc.stdout}\n{proc.stderr}"
+
+
+def _provenance(repo: Path) -> dict[str, dict]:
+    data = json.loads((repo / "data" / "provenance.json").read_text())
+    return {a["id"]: a for a in data["assets"]}
+
+
+def test_only_changed_assets_are_rewritten(tmp_path: Path):
+    shutil.copytree(SCRIPTS, tmp_path / "scripts")
+    shutil.copy(REPO_ROOT / "svgo.config.mjs", tmp_path / "svgo.config.mjs")
+    (tmp_path / "node_modules").symlink_to(REPO_ROOT / "node_modules")
+    assets = tmp_path / "sources" / "assets"
+    assets.mkdir(parents=True)
+    (tmp_path / "sources" / "registry.yaml").write_text(REGISTRY, encoding="utf-8")
+    Image.new("RGBA", (40, 20), (18, 58, 94, 255)).save(assets / "sample.png")
+    Image.new("RGBA", (30, 30), (18, 58, 94, 255)).save(assets / "opaque.png")
+    (assets / "sample.svg").write_text(SAMPLE_SVG, encoding="utf-8")
+    _pipeline(tmp_path)
+
+    logos = tmp_path / "logos"
+    first = _provenance(tmp_path)
+    assert all("normalisedSha256" in a for a in first.values())
+
+    # Stand in for a tool that encodes the same artwork differently: re-encode a
+    # normalised file and record it, as if the last run had produced these bytes.
+    raster = logos / "sample-raster.png"
+    with Image.open(raster) as im:
+        im.load()
+        im.save(raster, format="PNG", compress_level=0)
+    kept = raster.read_bytes()
+    path = tmp_path / "data" / "provenance.json"
+    data = json.loads(path.read_text())
+    for a in data["assets"]:
+        if a["id"] == "sample-raster":
+            a["normalisedSha256"] = hashlib.sha256(kept).hexdigest()
+    path.write_text(json.dumps(data), encoding="utf-8")
+    before = _provenance(tmp_path)
+
+    # One upstream file changes: it is rewritten, and the others are left alone.
+    Image.new("RGBA", (50, 30), (200, 0, 0, 255)).save(assets / "opaque.png")
+    _pipeline(tmp_path)
+    after = _provenance(tmp_path)
+    assert raster.read_bytes() == kept
+    assert {eid for eid in after if after[eid] != before[eid]} == {"sample-opaque"}
+    with Image.open(logos / "sample-opaque.png") as im:
+        assert im.size == (50, 30)
+
+    # Raw bytes left by a run that stopped before normalising are not taken for
+    # finished work, although the raw hash matches.
+    shutil.copy(assets / "opaque.png", logos / "sample-opaque.png")
+    (logos / "sample-opaque.small.png").unlink()
+    _pipeline(tmp_path)
+    assert _provenance(tmp_path) == after
+    assert (logos / "sample-opaque.small.png").is_file()
+
+    # --force makes every file again.
+    _pipeline(tmp_path, "--force")
+    assert raster.read_bytes() != kept

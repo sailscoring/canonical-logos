@@ -23,6 +23,11 @@ uv run python scripts/03_manifest.py    # build data/manifest.json (+ provenance
 uv run python scripts/04_validate.py    # shape, formats, denylist, attribution — must end "dataset valid."
 ```
 
+Fetching and normalising only rewrite the logos whose upstream file has changed.
+After changing `02_normalise.py`, `svgo.config.mjs` or the pinned Pillow or SVGO,
+run `01_fetch.py --force` to make every file again, and commit the result with
+the change.
+
 Then the dev checks:
 
 ```sh
