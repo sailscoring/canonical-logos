@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.2",
-  "generatedAt": "2027-01-01T18:06:40Z",
+  "generatedAt": "2027-01-02T12:48:19Z",
   "logos": [
     {
       "id": "1720",
@@ -369,6 +369,36 @@
       "retrievedAt": "2026-07-30T10:05:56Z",
       "derivatives": {
         "small": "logos/courtown-sc.small.png"
+      }
+    },
+    {
+      "id": "covy",
+      "class": "sponsor",
+      "displayName": "Covy",
+      "file": "logos/covy.png",
+      "format": "png",
+      "sha256": "dceb7c677a8330d130bd6423f5ffb3e5aa24bcd89b30de44d8b341d643984cb7",
+      "variants": [
+        {
+          "file": "logos/covy.png",
+          "variant": "primary",
+          "background": "dark"
+        }
+      ],
+      "sourceUrl": "https://hyc.ie/system/sponsor_logos/604/original/Covy_Logo_Box_Final.png",
+      "sourceKind": "direct",
+      "homepageUrl": "https://covywatersport.com",
+      "position": null,
+      "positionSource": null,
+      "assetUrl": "sources/assets/covy.png",
+      "licence": null,
+      "attribution": null,
+      "usageNote": null,
+      "quality": "ok",
+      "qualityNote": null,
+      "retrievedAt": "2027-01-02T12:48:18Z",
+      "derivatives": {
+        "small": "logos/covy.small.png"
       }
     },
     {

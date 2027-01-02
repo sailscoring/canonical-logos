@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2027-01-01T18:06:35Z",
+  "generatedAt": "2027-01-02T12:48:18Z",
   "assets": [
     {
       "id": "world-sailing",
@@ -892,6 +892,15 @@
       "rawSha256": "e682642fcec148a6da05fb2142fab817ee782361dc327c5cb1756b54e5650495",
       "retrievedAt": "2026-10-30T13:48:06Z",
       "normalisedSha256": "e41d6800b8644921fbdf5ab140566443390940e1d25f3e7f9a7911986dfab2f2"
+    },
+    {
+      "id": "covy",
+      "assetUrl": "sources/assets/covy.png",
+      "file": "logos/covy.png",
+      "fetchedFormat": "png",
+      "rawSha256": "fac33c59e73efee4bbb46ec0f962d6c24ddf9066b14250e3b777243cce27c39f",
+      "retrievedAt": "2027-01-02T12:48:18Z",
+      "normalisedSha256": "dceb7c677a8330d130bd6423f5ffb3e5aa24bcd89b30de44d8b341d643984cb7"
     },
     {
       "id": "fastnet-marine-oec",

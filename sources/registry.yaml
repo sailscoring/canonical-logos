@@ -1445,6 +1445,20 @@ logos:
       was copied from the live site in a browser by the maintainer and is
       committed byte-for-byte. See issue #54.
 
+  - id: "covy"
+    class: sponsor
+    displayName: "Covy"
+    source: https://hyc.ie/system/sponsor_logos/604/original/Covy_Logo_Box_Final.png
+    sourceKind: direct
+    assetUrl: sources/assets/covy.png
+    homepageUrl: https://covywatersport.com
+    note: >-
+      Covy Water Sport, the Irish wetsuit and sailing-wear brand. White "C"
+      with water-stroke cuts over a white "covy" wordmark on a red box; the box
+      is part of the mark, not a background fill. 1100x1240, from HYC's sponsor
+      upload, because covywatersport.com publishes only a 177x199 box without
+      the name. See issue #57.
+
   # --- Venues ---------------------------------------------------------------
   # A non-club racing location. The scorer picks the club logo when a club is
   # the venue, so this class is for the ones that are not clubs.
