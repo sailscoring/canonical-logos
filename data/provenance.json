@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2027-01-02T12:48:18Z",
+  "generatedAt": "2027-01-02T12:48:37Z",
   "assets": [
     {
       "id": "world-sailing",
@@ -901,6 +901,15 @@
       "rawSha256": "fac33c59e73efee4bbb46ec0f962d6c24ddf9066b14250e3b777243cce27c39f",
       "retrievedAt": "2027-01-02T12:48:18Z",
       "normalisedSha256": "dceb7c677a8330d130bd6423f5ffb3e5aa24bcd89b30de44d8b341d643984cb7"
+    },
+    {
+      "id": "sutton-cross-pharmacy",
+      "assetUrl": "sources/assets/sutton-cross-pharmacy.jpg",
+      "file": "logos/sutton-cross-pharmacy.jpg",
+      "fetchedFormat": "jpg",
+      "rawSha256": "d591f0acdfb5cde6d85c42e254af39553ea94ebff2093847fb0199f38e3692b5",
+      "retrievedAt": "2027-01-02T12:48:37Z",
+      "normalisedSha256": "dd84c59cd0c0696ae359229cf0d0bd7be6c5e4fb28aaee4050855a10536672f3"
     },
     {
       "id": "fastnet-marine-oec",

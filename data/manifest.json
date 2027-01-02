@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.2",
-  "generatedAt": "2027-01-02T12:48:19Z",
+  "generatedAt": "2027-01-02T12:48:38Z",
   "logos": [
     {
       "id": "1720",
@@ -2661,6 +2661,36 @@
       "retrievedAt": "2026-06-06T23:21:12Z",
       "derivatives": {
         "small": "logos/strangford-lough-yc.small.png"
+      }
+    },
+    {
+      "id": "sutton-cross-pharmacy",
+      "class": "sponsor",
+      "displayName": "Sutton Cross Pharmacy",
+      "file": "logos/sutton-cross-pharmacy.png",
+      "format": "png",
+      "sha256": "dd84c59cd0c0696ae359229cf0d0bd7be6c5e4fb28aaee4050855a10536672f3",
+      "variants": [
+        {
+          "file": "logos/sutton-cross-pharmacy.png",
+          "variant": "primary",
+          "background": "light"
+        }
+      ],
+      "sourceUrl": "https://hyc.ie/system/sponsor_logos/566/original/Sutton_Cross_Pharmacy_Logo.jpg",
+      "sourceKind": "direct",
+      "homepageUrl": null,
+      "position": null,
+      "positionSource": null,
+      "assetUrl": "sources/assets/sutton-cross-pharmacy.jpg",
+      "licence": null,
+      "attribution": null,
+      "usageNote": null,
+      "quality": "provisional",
+      "qualityNote": "188x102 JPEG on white with visible compression artifacts, from HYC's sponsor upload; the largest copy found. Replace with a vector or a transparent PNG at 512px or better from the pharmacy. See issue #58.",
+      "retrievedAt": "2027-01-02T12:48:37Z",
+      "derivatives": {
+        "small": "logos/sutton-cross-pharmacy.small.png"
       }
     },
     {

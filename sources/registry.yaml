@@ -1459,6 +1459,22 @@ logos:
       upload, because covywatersport.com publishes only a 177x199 box without
       the name. See issue #57.
 
+  - id: "sutton-cross-pharmacy"
+    class: sponsor
+    displayName: "Sutton Cross Pharmacy"
+    source: https://hyc.ie/system/sponsor_logos/566/original/Sutton_Cross_Pharmacy_Logo.jpg
+    sourceKind: direct
+    assetUrl: sources/assets/sutton-cross-pharmacy.jpg
+    quality: provisional
+    qualityNote: >-
+      188x102 JPEG on white with visible compression artifacts, from HYC's
+      sponsor upload; the largest copy found. Replace with a vector or a
+      transparent PNG at 512px or better from the pharmacy. See issue #58.
+    note: >-
+      Green interlocked "SPC" monogram whose letters start "Sutton",
+      "Pharmacy" and "Cross". No homepageUrl: the pharmacy has no website of
+      its own that we could find, only directory listings.
+
   # --- Venues ---------------------------------------------------------------
   # A non-club racing location. The scorer picks the club logo when a club is
   # the venue, so this class is for the ones that are not clubs.
